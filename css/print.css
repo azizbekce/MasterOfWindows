@@ -1,0 +1,66 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Windows Ustasi — A4 Print Stylesheet (Paper Worksheets & Classroom Handouts)
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 10pt !important;
+  }
+  .topbar,
+  .sidebar,
+  .sidebar-backdrop,
+  .mobile-bottom-nav,
+  .no-print,
+  .toast-container,
+  .modal-backdrop,
+  .item-actions-bar,
+  .offline-banner {
+    display: none !important;
+  }
+  .main-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page-shell {
+    max-width: 100% !important;
+  }
+  .card, .book-sheet, .worksheet-page {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: auto;
+    padding: 10px 12px !important;
+    margin-bottom: 10px !important;
+  }
+  .worksheet-break {
+    page-break-before: always;
+    break-before: page;
+  }
+  .book-table th {
+    background: #0F4C9C !important;
+    color: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-kbd-box {
+    display: inline-block;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    min-width: 28px;
+    height: 28px;
+    margin: 2px;
+    text-align: center;
+    line-height: 26px;
+    font-size: 7.5pt;
+    background: #fff;
+  }
+  .lined-notes-print div {
+    border-bottom: 1px solid #94a3b8;
+    height: 26px;
+  }
+}

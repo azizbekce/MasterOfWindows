@@ -363,6 +363,53 @@ def main():
             cols = len(tbl.columns)
             p_min, p_max = ch_range()
 
+            # ── 1x2 QR Code Online Platform Box (Page 2 in CE edition) ────────
+            if rows == 1 and cols == 2:
+                qr_paras = [p.text for c in tbl.rows[0].cells for p in c.paragraphs if p.text.strip()]
+                raw_qr = "\n".join(qr_paras).strip()
+                if raw_qr:
+                    # Ensure embedded QR image is saved to assets/img/book-qr.png
+                    qr_img_rel = "assets/img/book-qr.png"
+                    qr_out = ROOT / "assets" / "img" / "book-qr.png"
+                    if not qr_out.exists():
+                        for rel in doc.part.rels.values():
+                            if "image" in rel.reltype and "image3" in rel.target_ref:
+                                qr_out.write_bytes(rel.target_part.blob)
+                                break
+                    qr_lines_raw = [ln.strip() for ln in raw_qr.splitlines() if ln.strip()]
+                    qr_title = normalize_uzbek_prose(qr_lines_raw[0]) if qr_lines_raw else "Online kitob (QR kod)"
+                    qr_url = next((ln for ln in qr_lines_raw if ln.startswith("http")), "https://azizbekce.github.io/MasterOfWindows/")
+                    qr_norm_lines = [ln if ln.startswith("http") else normalize_uzbek_prose(ln) for ln in qr_lines_raw]
+                    qr_box_obj = {
+                        "id": "BOX-QR-01",
+                        "chapter": current_ch_num,
+                        "subsection": current_sub["title"] if current_sub else "",
+                        "page": 2,
+                        "type": "qr",
+                        "fill": cell_fill(tbl.rows[0].cells[1]),
+                        "leftBorder": cell_left_border(tbl.rows[0].cells[0]),
+                        "title": qr_title,
+                        "lines": qr_norm_lines,
+                        "url": qr_url,
+                        "image": qr_img_rel,
+                        "rawText": raw_qr,
+                        "sourceOriginal": raw_qr,
+                    }
+                    boxes.append(qr_box_obj)
+                    doc_blocks.append({
+                        "kind": "qr_box",
+                        "chapter": current_ch_num,
+                        "page": 2,
+                        "boxId": "BOX-QR-01",
+                        "boxType": "qr",
+                        "title": qr_title,
+                        "lines": qr_norm_lines,
+                        "url": qr_url,
+                        "image": qr_img_rel,
+                        "rawText": raw_qr,
+                    })
+                    continue
+
             # ── 1x1 Callout / Script / Exercise / Quiz box ────────────────────
             if rows == 1 and cols == 1:
                 box_counter += 1

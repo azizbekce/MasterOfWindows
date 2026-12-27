@@ -2,11 +2,11 @@
   "summary": {
     "totalTeachableItems": 577,
     "totalVariants": 198,
-    "totalBoxes": 52,
+    "totalBoxes": 53,
     "totalMetaItems": 6,
     "totalExercises": 6,
     "totalQuizzes": 5,
-    "totalCoverageRecords": 635,
+    "totalCoverageRecords": 636,
     "safetyBreakdown": {
       "safe": 480,
       "caution": 69,
@@ -9939,6 +9939,19 @@
       "page": 2,
       "label": "Umumiy xavfsizlik qoidasi",
       "safety": "danger",
+      "hasAnimation": false,
+      "hasSimulation": false,
+      "hasHint": false,
+      "hasQuiz": false,
+      "location": "#/book/2"
+    },
+    {
+      "id": "BOX-QR-01",
+      "kind": "box:qr",
+      "chapter": 0,
+      "page": 2,
+      "label": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+      "safety": "safe",
       "hasAnimation": false,
       "hasSimulation": false,
       "hasHint": false,

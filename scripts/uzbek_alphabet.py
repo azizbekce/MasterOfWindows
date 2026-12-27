@@ -196,17 +196,27 @@ def _convert_uz_token(word: str) -> str:
     if not word or "MEHNATKAŞ" in word or _has_cyrillic(word):
         return word
 
-    # Preserve leading/trailing punctuation outside the token
-    m_wrap = re.match(r"^([^A-Za-zŞÇÖĞşçöğ'‘’]*)(.*?)([^A-Za-zŞÇÖĞşçöğ'‘’]*)$", word)
+    # Preserve leading/trailing punctuation (including surrounding quotes ‘...’) outside the token,
+    # while keeping trailing o‘ / g‘ intact if a token ever ended with o‘ or g‘.
+    m_wrap = re.match(r"^([^A-Za-z0-9ŞÇÖĞşçöğ]*)(.*?)([^A-Za-z0-9ŞÇÖĞşçöğ]*)$", word)
     if not m_wrap:
         return word
     lead, core, trail = m_wrap.groups()
+    if trail.startswith(("‘", "'", "’")) and core.lower().endswith(("o", "g")):
+        core = core + trail[0]
+        trail = trail[1:]
     if not core:
         return word
 
-    # Handle slash-separated words (e.g. yoqiş/öciriş or ochish/yopish)
+    # Handle slash-separated, plus-joined, or dot-joined tokens (e.g. yoqiş/öciriş, Ctrl+Shift+Enter, Google.Chrome)
     if "/" in core:
         return lead + "/".join(_convert_uz_token(p) for p in core.split("/")) + trail
+    if "+" in core:
+        return lead + "+".join(_convert_uz_token(p) for p in core.split("+")) + trail
+    if "," in core and not core.endswith(","):
+        return lead + ",".join(_convert_uz_token(p) for p in core.split(",")) + trail
+    if "." in core and not core.endswith("."):
+        return lead + ".".join(_convert_uz_token(p) for p in core.split(".")) + trail
 
     # Handle explicit apostrophe stem+suffix like Mouse'siz, Touchpad'da, Cache'ni, Win11'ga
     if "'" in core or "’" in core or "‘" in core:
@@ -351,8 +361,10 @@ def find_old_uzbek_leaks(text: str) -> list[str]:
         t = re.sub(pat, " ", t, flags=re.I if _prefix in ("UR", "MS", "SG", "SH", "EX") else 0)
 
     leaks = []
-    for m in re.finditer(r"[A-Za-zŞÇÖĞşçöğ'‘’]+", t):
-        tok = m.group(0)
+    for m in re.finditer(r"[A-Za-z0-9ŞÇÖĞşçöğ'‘’]+", t):
+        tok = m.group(0).strip("'‘’")
+        if not tok:
+            continue
         if _has_cyrillic(tok) or "MEHNATKAŞ" in tok:
             continue
         if any(c in tok for c in "çÇ"):
@@ -362,7 +374,10 @@ def find_old_uzbek_leaks(text: str) -> list[str]:
             leaks.append(tok)
             continue
         if re.search(r"sh|ch", tok, re.I):
-            # Ignore allowlisted English/tech words
+            # Ignore allowlisted English/tech words (including compound + or . tokens like Ctrl+Shift+Enter, Google.Chrome)
+            sub_toks = [st for st in re.split(r"[+.,\"']", tok) if st]
+            if len(sub_toks) > 1 and all(st.lower() in TECH_STEMS or st.isdigit() for st in sub_toks):
+                continue
             if tok.lower() in TECH_STEMS:
                 continue
             ms = UZ_SUFFIX_RE.match(tok)

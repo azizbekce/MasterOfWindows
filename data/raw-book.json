@@ -89,7 +89,7 @@
           "page": 3
         },
         {
-          "title": "Windows 11'ga xos kombinatsiyalar",
+          "title": "Windows 11’ga xos kombinatsiyalar",
           "sourceOriginal": "Windows 11'ga xos kombinatsiyalar",
           "chapter": 1,
           "page": 5
@@ -512,7 +512,7 @@
     {
       "badge": "(Admin) / [W11]",
       "level": "Huquq / Versiya",
-      "meaning": "(Admin) — Ctrl+Şift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10.",
+      "meaning": "(Admin) — Ctrl+Shift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10.",
       "safety": "info"
     }
   ],
@@ -590,6 +590,25 @@
       "sourceOriginal": "Umumiy xavfsizlik qoidasi\nQöllanmadagi buyruqlarni faqat özingizning kompyuteringizda yoki öqituvçi ruxsati bilan işlating. Boşqa şaxsning kompyuteri, Wi-Fi paroli yoki hisobiga ruxsatsiz kirişga urinmang. Sariq va qizil buyruqlardan oldin muhim fayllarni zaxiralang va Tiklaş nuqtasini yarating."
     },
     {
+      "id": "BOX-QR-01",
+      "chapter": 0,
+      "subsection": "Şartli belgilar va xavfsizlik darajalari",
+      "page": 2,
+      "type": "qr",
+      "fill": "EFF6FF",
+      "leftBorder": "1256C9",
+      "title": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+      "lines": [
+        "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+        "QR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya ociladi, testlar yecib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.",
+        "https://azizbekce.github.io/MasterOfWindows/"
+      ],
+      "url": "https://azizbekce.github.io/MasterOfWindows/",
+      "image": "assets/img/book-qr.png",
+      "rawText": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/",
+      "sourceOriginal": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/"
+    },
+    {
       "id": "BOX-04",
       "chapter": 1,
       "subsection": "Sicqonca bilan asosiy amallar va ğildirak sirlari",
@@ -616,7 +635,7 @@
       "lines": [
         "Eng foydalilari — Asosiy",
         "Win + E va Win + D — Avval Fayllar oynasini ociş (Win+E), söng oynalarni yaşirib Iş stoliga ötiş (Win+D)",
-        "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Şift+S) va uni Clipboard tarixida köriş (Win+V)",
+        "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Shift+S) va uni Clipboard tarixida köriş (Win+V)",
         "Win + L — Ekranni darhol qulflaş yoki hisobni almaştiriş",
         "Win + X — Start tugmasining maxfiy tezkor tizim menyusi",
         "Alt + Shift / Ctrl + Shift / Win + Space — Klaviatura yozuv tilini almaştiriş",
@@ -817,7 +836,7 @@
       "lines": [
         "Touchpadni sozlaş va qulflaş",
         "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang.",
-        "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi."
+        "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
       ],
       "rawText": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
       "sourceOriginal": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
@@ -2191,7 +2210,7 @@
     {
       "id": "CH1-W11-01",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 1,
       "page": 5,
@@ -2205,7 +2224,7 @@
     {
       "id": "CH1-W11-02",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 2,
       "page": 5,
@@ -2219,7 +2238,7 @@
     {
       "id": "CH1-W11-03",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 3,
       "page": 5,
@@ -2233,7 +2252,7 @@
     {
       "id": "CH1-W11-04",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 4,
       "page": 5,
@@ -2247,7 +2266,7 @@
     {
       "id": "CH1-W11-05",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 5,
       "page": 5,
@@ -2261,7 +2280,7 @@
     {
       "id": "CH1-W11-06",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 6,
       "page": 5,
@@ -2813,7 +2832,7 @@
       "page": 7,
       "command": "Ctrl + Shift + V",
       "purpose": "Toza holda joylaş (Paste Plain)",
-      "explanation": "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Şift+C dan söng format qöllaydi).",
+      "explanation": "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi).",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "7 | Ctrl + Shift + V | Toza holda joylaş (Paste Plain) | Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi)."
@@ -3135,7 +3154,7 @@
       "page": 8,
       "command": "Ctrl + Shift + C",
       "purpose": "Uslubni nusxalaş (Word: Format Painter)",
-      "explanation": "Word da matn formatini nusxalaydi (keyin Ctrl+Şift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi.",
+      "explanation": "Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi.",
       "safetyLevel": "safe",
       "sourceFill": "F8F9FA",
       "sourceOriginal": "14 | Ctrl + Shift + C | Uslubni nusxalaş (Word: Format Painter) | Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
@@ -3569,7 +3588,7 @@
       "page": 10,
       "command": "Win + Shift + S (yoki R)",
       "purpose": "Kerakli qismni rasm/video oliş",
-      "explanation": "Ekrandan tanlangan joyni skrinşot qiladi; Win+Şift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi.",
+      "explanation": "Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi.",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "1 | Win + Shift + S (yoki R) | Kerakli qismni rasm/video oliş | Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
@@ -3750,8 +3769,8 @@
       "num": 7,
       "page": 10,
       "command": "Ctrl + D / Ctrl + Shift + D",
-      "purpose": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)",
-      "explanation": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)",
+      "purpose": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)",
+      "explanation": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "7 | Ctrl + D / Ctrl + Shift + D | Saytni Xatçöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma oçiq tabni)"
@@ -3890,8 +3909,8 @@
       "num": 17,
       "page": 10,
       "command": "Ctrl + Shift + J / Ctrl + U",
-      "purpose": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)",
-      "explanation": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)",
+      "purpose": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)",
+      "explanation": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "17 | Ctrl + Shift + J / Ctrl + U | Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)"
@@ -3904,8 +3923,8 @@
       "num": 18,
       "page": 10,
       "command": "Space / Shift + Space",
-      "purpose": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş",
-      "explanation": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş",
+      "purpose": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş",
+      "explanation": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş",
       "safetyLevel": "safe",
       "sourceFill": "F8F9FA",
       "sourceOriginal": "18 | Space / Shift + Space | Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş"
@@ -4157,7 +4176,7 @@
       "page": 11,
       "command": "Win + I → Touchpad / Fn + F5–F9",
       "purpose": "Touchpadni sozlaş va tez öciriş/yoqiş",
-      "explanation": "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang. Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi.",
+      "explanation": "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang. Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
       "safetyLevel": "safe",
       "sourceBoxId": "BOX-16",
       "sourceOriginal": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
@@ -10000,7 +10019,7 @@
               "cells": [
                 "(Admin) / [W11]",
                 "Huquq / Versiya",
-                "(Admin) — Ctrl+Şift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10."
+                "(Admin) — Ctrl+Shift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10."
               ],
               "safety": "info"
             }
@@ -10034,6 +10053,22 @@
           "rawText": "Umumiy xavfsizlik qoidasi\nQöllanmadagi buyruqlarni faqat özingizning kompyuteringizda yoki öqituvçi ruxsati bilan işlating. Boşqa şaxsning kompyuteri, Wi-Fi paroli yoki hisobiga ruxsatsiz kirişga urinmang. Sariq va qizil buyruqlardan oldin muhim fayllarni zaxiralang va Tiklaş nuqtasini yarating.",
           "fill": "FDECEA",
           "leftBorder": "C62828"
+        },
+        {
+          "kind": "qr_box",
+          "chapter": 0,
+          "page": 2,
+          "boxId": "BOX-QR-01",
+          "boxType": "qr",
+          "title": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+          "lines": [
+            "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+            "QR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya ociladi, testlar yecib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.",
+            "https://azizbekce.github.io/MasterOfWindows/"
+          ],
+          "url": "https://azizbekce.github.io/MasterOfWindows/",
+          "image": "assets/img/book-qr.png",
+          "rawText": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/"
         }
       ]
     },
@@ -10548,7 +10583,7 @@
           "lines": [
             "Eng foydalilari — Asosiy",
             "Win + E va Win + D — Avval Fayllar oynasini ociş (Win+E), söng oynalarni yaşirib Iş stoliga ötiş (Win+D)",
-            "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Şift+S) va uni Clipboard tarixida köriş (Win+V)",
+            "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Shift+S) va uni Clipboard tarixida köriş (Win+V)",
             "Win + L — Ekranni darhol qulflaş yoki hisobni almaştiriş",
             "Win + X — Start tugmasining maxfiy tezkor tizim menyusi",
             "Alt + Shift / Ctrl + Shift / Win + Space — Klaviatura yozuv tilini almaştiriş",
@@ -10569,13 +10604,13 @@
           "kind": "subheading",
           "chapter": 1,
           "page": 5,
-          "title": "Windows 11'ga xos kombinatsiyalar",
+          "title": "Windows 11’ga xos kombinatsiyalar",
           "sourceOriginal": "Windows 11'ga xos kombinatsiyalar"
         },
         {
           "kind": "data_table",
           "chapter": 1,
-          "subsection": "Windows 11'ga xos kombinatsiyalar",
+          "subsection": "Windows 11’ga xos kombinatsiyalar",
           "page": 5,
           "tableType": "shortcut",
           "headers": [
@@ -11259,7 +11294,7 @@
                 "7",
                 "Ctrl + Shift + V",
                 "Toza holda joylaş (Paste Plain)",
-                "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Şift+C dan söng format qöllaydi)."
+                "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi)."
               ],
               "safety": "safe",
               "page": 7
@@ -11560,7 +11595,7 @@
                 "14",
                 "Ctrl + Shift + C",
                 "Uslubni nusxalaş (Word: Format Painter)",
-                "Word da matn formatini nusxalaydi (keyin Ctrl+Şift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
+                "Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
               ],
               "safety": "safe",
               "page": 8
@@ -12012,7 +12047,7 @@
                 "1",
                 "Win + Shift + S (yoki R)",
                 "Kerakli qismni rasm/video oliş",
-                "Ekrandan tanlangan joyni skrinşot qiladi; Win+Şift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
+                "Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
               ],
               "safety": "safe",
               "page": 10
@@ -12170,7 +12205,7 @@
               "cells": [
                 "7",
                 "Ctrl + D / Ctrl + Shift + D",
-                "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)"
+                "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)"
               ],
               "safety": "safe",
               "page": 10
@@ -12270,7 +12305,7 @@
               "cells": [
                 "17",
                 "Ctrl + Shift + J / Ctrl + U",
-                "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)"
+                "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)"
               ],
               "safety": "safe",
               "page": 10
@@ -12280,7 +12315,7 @@
               "cells": [
                 "18",
                 "Space / Shift + Space",
-                "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş"
+                "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş"
               ],
               "safety": "safe",
               "page": 10
@@ -12563,7 +12598,7 @@
           "lines": [
             "Touchpadni sozlaş va qulflaş",
             "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang.",
-            "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi."
+            "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
           ],
           "rawText": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
           "fill": "EFF6FF",

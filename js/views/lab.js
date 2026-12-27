@@ -8,6 +8,59 @@
   const WU = window.WinUstasi;
   let activeCleanup = null;
 
+  function renderSimpleAnatomyHtml(item, displayCmd, rawCmd, keySpec, purposeTxt) {
+    const ks = keySpec || {};
+    const whereTxt = ks.inputWhere || "Windows iş stoli";
+    let step2Html = "";
+
+    if (ks.mode === "keys") {
+      if (ks.sequence && ks.sequence.length) {
+        step2Html = ks.sequence.map((grp) =>
+          `<span class="anat-pill k-tap">${WU.esc(grp.join(" + "))}</span>`
+        ).join('<span class="text-soft fw-bold">→</span>');
+      } else {
+        const holds = (ks.hold || []).map((k) => `<span class="anat-pill k-hold" title="Bosib uşlab turing">${WU.esc(k)} <small style="opacity:.75">(uşlab)</small></span>`);
+        const holdSet = new Set(ks.hold || []);
+        const taps = (ks.keys || []).filter((k) => !holdSet.has(k)).map((k) => `<span class="anat-pill k-tap" title="Bosing">${WU.esc(k)}</span>`);
+        step2Html = [...holds, ...taps].join('<span class="text-soft fw-bold">+</span>');
+      }
+    } else if (ks.mode === "mouse" || ks.mode === "keymouse") {
+      const modPill = ks.requiredMod ? `<span class="anat-pill k-hold">${WU.esc(ks.requiredMod)} <small style="opacity:.75">(uşlab)</small></span><span class="text-soft fw-bold">+</span>` : "";
+      step2Html = `${modPill}<span class="anat-pill k-tap">🖱 ${WU.esc(displayCmd)}</span>`;
+    } else if (ks.mode === "touchpad") {
+      step2Html = `<span class="anat-pill k-tap">👆 ${WU.esc(displayCmd)}</span>`;
+    } else if (["command", "script", "compare"].includes(ks.mode)) {
+      const firstLine = String(rawCmd || displayCmd || "").split("\n")[0].trim();
+      const parts = firstLine.split(/\s+/).slice(0, 6);
+      const pills = parts.map((tok, i) => {
+        if (i === 0) return `<span class="anat-pill c-verb" title="Asosiy buyruq">${WU.esc(tok)}</span>`;
+        if (/^(?:\/|--?)[A-Za-z0-9:?=-]+$/.test(tok)) return `<span class="anat-pill c-flag" title="Parametr / rejim">${WU.esc(tok)}</span>`;
+        return `<span class="anat-pill c-arg" title="Qiymat yoki manzil">${WU.esc(tok.length > 24 ? tok.slice(0, 22) + "…" : tok)}</span>`;
+      }).join(" ");
+      step2Html = `${ks.isWinR || item.tableType === "winr" ? '<span class="anat-pill k-hold">Win+R</span><span class="text-soft">→</span>' : ""}${pills} <span class="anat-pill k-tap">↵ Enter</span>`;
+    } else {
+      step2Html = `<span class="anat-pill c-verb">${WU.esc(displayCmd.length > 44 ? displayCmd.slice(0, 42) + "…" : displayCmd)}</span>`;
+    }
+
+    const shortOut = (purposeTxt || "").length > 88 ? purposeTxt.slice(0, 86) + "…" : purposeTxt;
+    return `
+      <div class="simple-guide-grid" aria-label="Qisqa 3 qadamli qöllanma">
+        <div class="sg-step">
+          <div class="sg-step-label"><span class="sg-num">1</span> Qayerda bajariladi</div>
+          <div class="sg-body">${WU.esc(whereTxt)}</div>
+        </div>
+        <div class="sg-step">
+          <div class="sg-step-label"><span class="sg-num">2</span> Nimani bosasiz / yozasiz</div>
+          <div class="sg-body">${step2Html}</div>
+        </div>
+        <div class="sg-step">
+          <div class="sg-step-label"><span class="sg-num">3</span> Ekranda nima özgaradi</div>
+          <div class="sg-body" style="color:var(--safe-fg);">✓ ${WU.esc(shortOut)}</div>
+        </div>
+      </div>
+    `;
+  }
+
   function renderWinreSteps(host, onWin) {
     const flow = [
       { prompt: "1-qadam: WinRE ga kiriş ucun qaysi tugmani bosib ‘Restart’ tanlaysiz?", opts: ["Ctrl + Restart", "Shift + Restart", "Esc + Restart"], ok: 1 },
@@ -184,6 +237,7 @@
           <div class="inline-hint-box hidden mt-2" data-role="hint-panel">
             <strong>${WU.esc(item.hint.question)}</strong> ${WU.esc(item.hint.text)}
           </div>
+          ${renderSimpleAnatomyHtml(item, curDisplayCmd, curCmd, curKeySpec, curPurpose)}
         </div>
 
         ${safetyHtml}

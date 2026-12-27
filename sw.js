@@ -1,5 +1,5 @@
 /* Windows Ustasi — Offline-first Service Worker */
-const CACHE_NAME = "windows-ustasi-v7";
+const CACHE_NAME = "windows-ustasi-v8";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -11,6 +11,7 @@ const CORE_ASSETS = [
   "./css/print.css",
   "./assets/img/cover.png",
   "./assets/img/back-cover.png",
+  "./assets/img/book-qr.png",
   "./assets/img/logo-mehnatkash.png",
   "./assets/img/logo-mehnatkash-horizontal.png",
   "./assets/img/logo-mehnatkash-wordmark.png",

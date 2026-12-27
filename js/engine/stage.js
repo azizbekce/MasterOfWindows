@@ -56,6 +56,19 @@
       </svg>`;
   }
 
+  // Syntax highlighter for beginner command clarity (preserves exact textContent!)
+  function highlightCmdHtml(raw) {
+    if (!raw) return "";
+    return String(raw).split(/(\s+)/).map((tok, idx) => {
+      if (!tok || /^\s+$/.test(tok)) return tok;
+      if (idx === 0) return `<span class="syn-verb">${WU.esc(tok)}</span>`;
+      if (/^(?:&&|\|\||[|>]+)$/.test(tok)) return `<span class="syn-op">${WU.esc(tok)}</span>`;
+      if (/^(?:\/[A-Za-z0-9:?=-]+|--?[A-Za-z0-9_-]+)$/.test(tok)) return `<span class="syn-flag">${WU.esc(tok)}</span>`;
+      if (/^["'].*|^%[A-Za-z0-9_]+%|^[A-Za-z]:\\/.test(tok)) return `<span class="syn-str">${WU.esc(tok)}</span>`;
+      return WU.esc(tok);
+    }).join("");
+  }
+
   function renderStartFlyoutHtml() {
     const apps = [
       ["edge", "Edge"], ["word", "Word"], ["excel", "Excel"], ["powerpoint", "PowerPoint"], ["explorer", "Explorer"], ["settings", "Settings"],
@@ -611,7 +624,7 @@
       const title = isGreenTitle ? "Darslik — Command Prompt" : (sceneType === "terminal" ? "Windows Terminal" : (isPS ? "Windows PowerShell" : "Command Prompt"));
       return windowChrome(
         title,
-        `<pre class="win-term-pre">Microsoft Windows [Version 10.0.22631.4317 — Xavfsiz demo]\n\n<span style="color:#FACC15;">${WU.esc(prompt)}</span><span data-role="live-typed">${WU.esc(typed)}</span>${tr === "typing" ? '<span class="typing-caret"></span>' : ""}<div data-role="live-term-out" style="margin-top:8px;color:${outColor};display:${showOut ? "block" : "none"};">${showOut ? WU.esc(termOut || purp) : ""}</div></pre>`,
+        `<pre class="win-term-pre">Microsoft Windows [Version 10.0.22631.4317 — Xavfsiz demo]\n\n<span style="color:#FACC15;">${WU.esc(prompt)}</span><span data-role="live-typed">${highlightCmdHtml(typed)}</span>${tr === "typing" ? '<span class="typing-caret"></span>' : ""}<div data-role="live-term-out" style="margin-top:8px;color:${outColor};display:${showOut ? "block" : "none"};">${showOut ? WU.esc(termOut || purp) : ""}</div></pre>`,
         (isPS ? "ps-win " : "dark-win ") + (isMatrix ? "matrix-mode" : ""),
         isPS ? "powershell" : "cmd"
       );
@@ -815,17 +828,19 @@
       const isRec = cl.includes("shift + r") || cl.includes("alt + r");
       const active = tr === "result" || tr === "action";
       return `
-        ${windowChrome("Hisobot_2026.docx — Microsoft Word", `
-          <div style="font-size:0.75rem;color:#334155;line-height:1.55;">
-            <strong style="color:#0F4C9C;">MEHNATKAŞ — Tizim samaradorligi jadvali</strong>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;">
-              <div style="padding:6px;background:#EFF6FF;border-radius:6px;border:1px solid #BFDBFE;">SSD Tezligi: <strong>3,500 MB/s</strong></div>
-              <div style="padding:6px;background:#ECFDF5;border-radius:6px;border:1px solid #A7F3D0;">RAM Holati: <strong>Soğlom ✓</strong></div>
-            </div>
-          </div>`, "", "snipdoc")}
+        <div style="width:100%;display:flex;justify-content:center;margin-top:28px;">
+          ${windowChrome("Hisobot_2026.docx — Microsoft Word", `
+            <div style="font-size:0.75rem;color:#334155;line-height:1.55;">
+              <strong style="color:#0F4C9C;">MEHNATKAŞ — Tizim samaradorligi jadvali</strong>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;">
+                <div style="padding:6px;background:#EFF6FF;border-radius:6px;border:1px solid #BFDBFE;">SSD Tezligi: <strong>3,500 MB/s</strong></div>
+                <div style="padding:6px;background:#ECFDF5;border-radius:6px;border:1px solid #A7F3D0;">RAM Holati: <strong>Soğlom ✓</strong></div>
+              </div>
+            </div>`, "", "snipdoc")}
+        </div>
         <div class="w11-snip-fullscreen">
           ${tr === "result" && !isRec ? '<div class="win-shutter-flash"></div>' : ""}
-          <div class="win-snip-bar" style="left:50%;transform:translateX(-50%);top:8px;align-items:center;">
+          <div class="win-snip-bar" style="left:50%;transform:translateX(-50%);top:6px;align-items:center;">
             ${ico("snip", 16)}
             <span>▭</span><span>🪟</span><span>🖥</span><span>|</span>
             ${isRec ? '<span style="color:#F87171;font-weight:800;">● REC 00:04 • Snipping Tool</span>' : '<span style="color:#BAE6FD;font-weight:700;">Snipping Tool</span>'}
@@ -843,7 +858,26 @@
     }
 
     if (sceneType === "multimonitor") {
-      return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;width:92%;z-index:5;"><div style="background:rgba(255,255,255,.95);border-radius:9px;padding:12px;box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:center;font-size:0.78rem;"><strong>1-Monitor (Asosiy)</strong><div style="color:#475467;margin-top:5px;">${tr === "result" ? "Iş stoli 1" : "Faol oyna şu yerda"}</div></div><div style="background:${tr === "result" ? "#DCFCE7" : "rgba(226,232,240,.88)"};border:2px solid ${tr === "result" ? "#16A34A" : "transparent"};border-radius:9px;padding:12px;box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:center;font-size:0.78rem;transition:all 340ms;"><strong>2-Monitor / Proyektor</strong><div style="color:#146C2E;margin-top:5px;font-weight:700;">${tr === "result" ? "✓ " + WU.esc(purp) : "Ulangan — kutilmoqda…"}</div></div></div>`;
+      return `<div class="dual-mon-grid">
+        <div class="mini-bezel-mon">
+          <div class="mini-bezel-scr">
+            <div style="background:rgba(255,255,255,.94);color:#0F172A;border-radius:7px;padding:8px 10px;width:90%;box-shadow:0 6px 16px rgba(0,0,0,.35);">
+              <strong style="color:#0F4C9C;">1-Monitor (Asosiy)</strong>
+              <div style="color:#475467;margin-top:3px;font-size:0.72rem;">${tr === "result" ? "Iş stoli 1 — Faol" : "Oyna hozir 1-ekranda"}</div>
+            </div>
+          </div>
+          <div class="mini-bezel-stand"></div>
+        </div>
+        <div class="mini-bezel-mon" style="border-color:${tr === "result" ? "#38BDF8" : "#475569"};">
+          <div class="mini-bezel-scr">
+            <div style="background:${tr === "result" ? "#DCFCE7" : "rgba(248,250,252,.88)"};color:#0F172A;border:2px solid ${tr === "result" ? "#16A34A" : "transparent"};border-radius:7px;padding:8px 10px;width:90%;box-shadow:0 6px 16px rgba(0,0,0,.35);transition:all 340ms;">
+              <strong style="color:#14532D;">2-Monitor / Proyektor</strong>
+              <div style="color:#146C2E;margin-top:3px;font-weight:700;font-size:0.72rem;">${tr === "result" ? "✓ " + WU.esc(purp) : "HDMI / Simsiz ulangan"}</div>
+            </div>
+          </div>
+          <div class="mini-bezel-stand"></div>
+        </div>
+      </div>`;
     }
 
     if (sceneType === "virtualdesktop") {
@@ -979,7 +1013,6 @@
           <div data-role="scene-layer" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;z-index:5;position:relative;">
             ${renderSceneBody(stype, item, curStep, termOut, typedSoFar)}
           </div>
-          <div class="win-key-osd ${osdInner ? "visible" : ""}" data-role="key-osd">${osdInner}</div>
           <div class="sim-ripple ${curStep.transition === "action" || curStep.transition === "enter" ? "fire" : ""}" data-role="ripple" style="left:${px}%;top:${py}%;"></div>
           <div class="sim-pointer" data-role="pointer" style="left:${px}%;top:${py}%;">${CURSORS[cursorType]}</div>
           <div class="win-ctx-menu hidden" data-role="stage-ctx"></div>
@@ -1049,7 +1082,9 @@
       if (!container) return false;
       const el = container.querySelector('[data-role="live-typed"]');
       if (!el) return false;
-      el.textContent = text;
+      const inTerm = !!el.closest(".win-term-pre");
+      if (inTerm) el.innerHTML = highlightCmdHtml(text);
+      else el.textContent = text;
       return true;
     },
 
@@ -1128,7 +1163,7 @@
           ghost.className = "win-snap-ghost " + resolveSnapGhost(item && item.command, curStep.transition);
         }
 
-        const osd = existingShell.querySelector('[data-role="key-osd"]');
+        const osd = container.querySelector('[data-role="key-osd"]');
         const osdInner = formatOsdHtml(curStep.keys, curStep.transition, item && item.command);
         if (osd) {
           if (osdInner) {
@@ -1138,6 +1173,10 @@
             osd.classList.remove("visible");
           }
         }
+        const hudBadge = container.querySelector('[data-role="hud-step-badge"]');
+        const hudText = container.querySelector('[data-role="hud-step-text"]');
+        if (hudBadge) hudBadge.textContent = `${clampedIdx + 1}/${steps.length || 1}-qadam`;
+        if (hudText) hudText.textContent = curStep.caption || (item && item.purposeSimple) || "";
 
         const trayLangEl = existingShell.querySelector('[data-role="tray-lang"]');
         if (trayLangEl) {
@@ -1188,9 +1227,21 @@
         return;
       }
 
-      // Initial mount inside Nano Banana 3 photorealistic studio environment
+      // Initial mount inside Nano Banana 3 photorealistic studio environment + non-overlapping Cinema HUD Bar
+      const initOsd = formatOsdHtml(curStep.keys, curStep.transition, item && item.command);
+      const initCap = curStep.caption || (item && item.purposeSimple) || "Tayyor";
       container.innerHTML = `
         <div class="sim-studio-env">
+          <div class="sim-hud-bar" data-role="sim-hud-bar">
+            <div class="sim-hud-step">
+              <span class="sim-hud-badge" data-role="hud-step-badge">${clampedIdx + 1}/${steps.length || 1}-qadam</span>
+              <span data-role="hud-step-text">${WU.esc(initCap)}</span>
+            </div>
+            <div class="sim-hud-right">
+              <div class="win-key-osd ${initOsd ? "visible" : ""}" data-role="key-osd">${initOsd}</div>
+              <button type="button" class="sim-wall-btn" data-act="toggle-4k-wall" title="4K Windows 11 fonini almaştiriş">4K Fon ⟳</button>
+            </div>
+          </div>
           <div class="sim-stage-shell" data-stage-key="${WU.esc(stageKey)}" data-step-idx="${clampedIdx}">
             <div class="mon-webcam"></div>
             ${buildScreenHtml(item, sceneSpec, termOut, clampedIdx, typedSoFar)}
@@ -1288,6 +1339,12 @@
       });
 
       container.addEventListener("click", (e) => {
+        const wallBtn = e.target.closest && e.target.closest('[data-act="toggle-4k-wall"]');
+        if (wallBtn) {
+          const ws = container.querySelector('[data-role="win-screen"]');
+          if (ws) ws.classList.toggle("wall-alt-bloom");
+          return;
+        }
         const fly = container.querySelector('[data-role="interactive-flyout"]');
         const tbBtn = e.target.closest && e.target.closest("[data-tb]");
         if (tbBtn && fly) {
@@ -1399,6 +1456,22 @@
           clip.style.clipPath = `inset(0 ${100 - v}% 0 0)`;
           div.style.left = v + "%";
         });
+      }
+
+      // Dynamic 16:9 edge-to-edge scaling for Before/After mini viewports at any device width
+      const viewports = Array.from(root.querySelectorAll(".ba-viewport"));
+      function syncBaScale() {
+        viewports.forEach((vp) => {
+          const w = vp.clientWidth;
+          if (w > 20) vp.style.setProperty("--ba-s", (w / 760).toFixed(4));
+        });
+      }
+      syncBaScale();
+      if ("ResizeObserver" in window && viewports.length) {
+        const ro = new ResizeObserver(syncBaScale);
+        viewports.forEach((vp) => ro.observe(vp));
+      } else {
+        setTimeout(syncBaScale, 120);
       }
     },
   };

@@ -1,11 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   Windows Ustasi — Cinema-Grade 60fps Animation Timeline Controller v6
+   Windows Ustasi — Cinema-Grade 60fps Video-Style Animation Controller v8
+   - Smooth 60fps continuous timeline scrubber + timecode (00:00 / 00:06)
+   - Optional Auto-Loop ("Avto-takror") for classroom TVs & projectors
    - Auto-plays smoothly on mount (respects animMode === "off" / reduced-motion)
-   - Zero-flicker persistent DOM morphing via WU.ENGINE.stage
-   - Live 3D virtual keyboard typing pulse for BOTH shortcuts & typed commands
-   - Line-by-line streaming console output for CMD / PowerShell / winget
-   - Supports Play/Pause, Back, Forward, Replay, Speed (0.5x/1x/1.5x),
-     "Batafsil izohli sekin rejim", and Interactive Before/After Wipe Slider.
+   - Zero-flicker persistent DOM morphing + non-overlapping Cinema HUD sync
+   - Live 3D virtual keyboard typing pulse + line-by-line console streaming
    ═══════════════════════════════════════════════════════════════════════════ */
 (function () {
   const WU = window.WinUstasi;
@@ -17,18 +16,31 @@
       const stype = (sceneSpec && sceneSpec.sceneType) || "desktop";
       let idx = 0;
       let playing = false;
+      let loopMode = false;
       let slowDetailMode = false;
       let speed = 1;
       let timer = null;
       let typingTimer = null;
       let streamTimer = null;
+      let rafId = null;
+      let stepStartedAt = 0;
+      let stepDurationMs = 1500;
       let lastTickSoundAt = 0;
+
+      const totalNominalSec = Math.max(3, Math.round(steps.length * 1.6));
+      function fmtSec(s) {
+        const cl = Math.max(0, Math.round(s));
+        return "00:" + String(cl).padStart(2, "0");
+      }
 
       container.innerHTML = `
         <div data-role="stage-host"></div>
-        <div class="anim-timeline" data-role="timeline" aria-label="Animatsiya bosqiclari">
-          <span class="anim-timeline-fill" data-role="timeline-fill"></span>
-          <div class="anim-timeline-dots" data-role="timeline-dots"></div>
+        <div class="anim-video-bar">
+          <div class="anim-timeline" data-role="timeline" aria-label="Animatsiya bosqiclari">
+            <span class="anim-timeline-fill" data-role="timeline-fill"></span>
+            <div class="anim-timeline-dots" data-role="timeline-dots"></div>
+          </div>
+          <span class="anim-timecode" data-role="timecode">00:00 / ${fmtSec(totalNominalSec)}</span>
         </div>
         <div class="anim-caption-box" data-role="caption-box">
           <span class="anim-step-pill" data-role="step-pill">1 / ${steps.length}</span>
@@ -42,6 +54,7 @@
           <button type="button" class="btn btn-sm btn-primary" data-act="play">${WU.icon("play")} Boşlaş</button>
           <button type="button" class="btn btn-sm" data-act="next">Keyingi ▶</button>
           <button type="button" class="btn btn-sm" data-act="replay">${WU.icon("replay")} Qayta</button>
+          <button type="button" class="btn btn-sm" data-act="loop" title="Video kabi töxtovsiz qayta aylantiriş">🔁 Avto-takror</button>
           <button type="button" class="btn btn-sm btn-accent" data-act="slow">🐢 Batafsil sekin</button>
           <select class="ctrl-select" data-act="speed" aria-label="Animatsiya tezligi">
             <option value="0.5">0.5× (Sekin)</option>
@@ -60,7 +73,9 @@
       const slowText = container.querySelector('[data-role="slow-detail-text"]');
       const timelineFill = container.querySelector('[data-role="timeline-fill"]');
       const timelineDots = container.querySelector('[data-role="timeline-dots"]');
+      const timecodeEl = container.querySelector('[data-role="timecode"]');
       const playBtn = container.querySelector('[data-act="play"]');
+      const loopBtn = container.querySelector('[data-act="loop"]');
       const slowBtn = container.querySelector('[data-act="slow"]');
       const speedSel = container.querySelector('[data-act="speed"]');
 
@@ -97,6 +112,7 @@
         if (timer) { clearTimeout(timer); timer = null; }
         if (typingTimer) { clearInterval(typingTimer); typingTimer = null; }
         if (streamTimer) { clearInterval(streamTimer); streamTimer = null; }
+        if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
       }
 
       function softTypeSound() {
@@ -107,13 +123,37 @@
         }
       }
 
+      function setProgressPct(pct) {
+        const clamped = Math.max(0, Math.min(100, pct));
+        timelineFill.style.width = `${clamped.toFixed(1)}%`;
+        if (timecodeEl) {
+          const curSec = (clamped / 100) * totalNominalSec;
+          timecodeEl.textContent = `${fmtSec(curSec)} / ${fmtSec(totalNominalSec)}`;
+        }
+      }
+
+      function startSmoothScrubber() {
+        if (rafId) cancelAnimationFrame(rafId);
+        function tick() {
+          if (!playing || !document.body.contains(container)) return;
+          const n = Math.max(1, steps.length - 1);
+          const elapsed = Math.min(1, (performance.now() - stepStartedAt) / Math.max(200, stepDurationMs));
+          const pct = steps.length > 1
+            ? Math.min(100, ((idx + (idx < n ? elapsed : 0)) / n) * 100)
+            : 100;
+          setProgressPct(pct);
+          rafId = requestAnimationFrame(tick);
+        }
+        rafId = requestAnimationFrame(tick);
+      }
+
       function renderStep(animateTyping) {
         clearTimers();
         const st = steps[idx] || {};
         stepPill.textContent = `${idx + 1} / ${steps.length}`;
         capText.textContent = st.caption || "";
         const progress = steps.length > 1 ? (idx / (steps.length - 1)) * 100 : 100;
-        timelineFill.style.width = `${progress}%`;
+        setProgressPct(progress);
         timelineDots.querySelectorAll("[data-step]").forEach((dot, i) => {
           dot.classList.toggle("active", i <= idx);
           if (i === idx) dot.setAttribute("aria-current", "step");
@@ -168,7 +208,6 @@
         } else {
           WU.ENGINE.stage.render(stageHost, item, sceneSpec, termOut, idx, st.typedText || null);
 
-          // Live line-by-line streaming output on terminal result step
           if (animateTyping && !animOff && isConsoleScene && st.transition === "result" && termOut && termOut.includes("\n")) {
             const lines = String(termOut).split("\n");
             if (lines.length > 1) {
@@ -206,14 +245,22 @@
           ? customDelayMs
           : (slowDetailMode ? 2900 : (st.transition === "typing" ? 1700 + typedBonus : (st.transition === "ready" ? 950 : 1450)));
         const wait = Math.max(420, Math.round(base / speed));
+        stepStartedAt = performance.now();
+        stepDurationMs = wait;
+        startSmoothScrubber();
         timer = setTimeout(() => {
           if (!document.body.contains(container)) { clearTimers(); return; }
           if (idx < steps.length - 1) {
             idx += 1;
             renderStep(true);
             scheduleNext();
+          } else if (loopMode) {
+            idx = 0;
+            renderStep(true);
+            scheduleNext(850);
           } else {
             playing = false;
+            setProgressPct(100);
             updatePlayBtn();
           }
         }, wait);
@@ -225,6 +272,18 @@
           clearTimers();
           updatePlayBtn();
         } else {
+          if (idx >= steps.length - 1) idx = 0;
+          playing = true;
+          updatePlayBtn();
+          renderStep(true);
+          scheduleNext();
+        }
+      });
+
+      loopBtn.addEventListener("click", () => {
+        loopMode = !loopMode;
+        loopBtn.classList.toggle("btn-primary", loopMode);
+        if (loopMode && !playing) {
           if (idx >= steps.length - 1) idx = 0;
           playing = true;
           updatePlayBtn();
@@ -276,7 +335,6 @@
 
       WU.ENGINE.stage.bindBeforeAfter(container);
 
-      // Initial mount + Cinema Auto-Play (unless user disabled animations)
       const reducedSys = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const autoPlayAllowed = WU.state.animMode !== "off" && !reducedSys && steps.length > 1;
       renderStep(false);

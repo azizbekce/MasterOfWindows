@@ -8,7 +8,7 @@ Manba: `source/Windows_Ustasi.docx` va `assets/pdf/Windows_Ustasi.pdf` (36 sahif
 |---|---|
 | Örgatiladigan alohida elementlar | **577** |
 | Ajratilgan alohida sub-variantlar (juft buyruq/tugmalar) | **198** |
-| Qöllanma quticalari (eslatma, ogohlantiriş, skript, maşq, quiz) | **52** |
+| Qöllanma quticalari (eslatma, ogohlantiriş, skript, maşq, quiz) | **53** |
 | Meta / mundarija / muqova / qaydlar | **6** |
 | Amaliy maşqlar töplami (6 bob) | **6** |
 | Qisqa öz-özini tekşiriş töplami | **5** |
@@ -609,6 +609,7 @@ Manba: `source/Windows_Ustasi.docx` va `assets/pdf/Windows_Ustasi.pdf` (36 sahif
 | `BOX-01` | box:tip | 0 | 2 | Uşbu qöllanma Windows 10/11 da tez va xavfsiz işlaş ucun tay | safe | `#/book/2` |
 | `BOX-02` | box:tip | 0 | 2 | Maslahat: Yangi buyruqlarni avval sinov papkasida (md Test,  | safe | `#/book/2` |
 | `BOX-03` | box:warning | 0 | 2 | Umumiy xavfsizlik qoidasi | danger | `#/book/2` |
+| `BOX-QR-01` | box:qr | 0 | 2 | Interaktiv simulyatsiya, testlar va online kitob (QR kod) | safe | `#/book/2` |
 | `BOX-04` | box:tip | 1 | 3 | Kompyuterda işlaşni şulardan boşlang. Sicqonca ğildiragining | safe | `#/book/3` |
 | `BOX-05` | box:highlights | 1 | 4 | Eng foydalilari — Asosiy | safe | `#/book/4` |
 | `BOX-06` | box:tip | 1 | 5 | Noutbuk eslatmasi: Alt + F4, F2 yoki F5 bosilganda ovoz yoki | safe | `#/book/5` |

@@ -1329,12 +1329,37 @@
 @media (max-width: 640px) {
   .sim-stage-shell { padding: 8px 8px 6px; border-radius: 12px; }
   .win-screen { min-height: 290px; }
+  .win-window { width: 100%; max-width: 100%; }
+  .win-titlebar { min-width: 0; }
+  .win-winbtns { flex-shrink: 0; }
+  .sim-studio-env,
+  .hw-mouse-hud,
+  .hw-mouse-card,
+  .mouse-win-arena,
+  .tp-laptop-screen { width: 100%; max-width: 100%; min-width: 0; }
   .win-taskbar { height: 40px; }
   .win-tb-widget { display: none; }
   .win-tb-tray { font-size: .68rem; }
   .win-tb-search { display: none; }
   .sim-stage-shell::before,
   .sim-stage-shell::after { display: none; }
+  .lab-practice-grid { min-width: 0; }
+  .lab-practice-grid > * { min-width: 0; max-width: 100%; }
+  .hw-mouse-card { max-width: 100%; }
+  .mouse-win-arena { max-width: 100%; }
+  .win-panel-overlay {
+    min-width: 0;
+    width: calc(100% - 16px);
+    max-width: calc(100% - 16px);
+  }
+  .vkbd-wrap { margin-left: -4px; margin-right: -4px; }
+  .term-input-row { flex-wrap: wrap; }
+  .term-prompt { width: 100%; }
+  .term-input { width: 100%; min-width: 0; }
+  .anim-controls { align-items: stretch; }
+  .anim-controls .btn { flex: 1 1 90px; }
+  .win-snip-bar { left: 8px; right: 8px; justify-content: center; }
+  .win-snip-box { max-width: calc(100% - 32px); text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2296,4 +2321,266 @@
   .win-screen { height: 295px; min-height: 295px; }
   .tp-ultrabook-photo-deck { min-height: 175px; }
   .tp-ultrabook-photo-deck .photo-glass-pad { left: 10%; width: 80%; }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   v8 ULTRA-CLARITY, ZERO-OVERLAP CINEMA HUD, SYNTAX HIGHLIGHTING,
+   DYNAMIC BEFORE/AFTER SCALING & FULL PHONE / TABLET / PC / 4K TV SUPPORT
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Default Desktop = Nano Banana 3 4K Cobalt Satin-Glass (maximum icon/window contrast);
+   Alt toggle = Nano Banana 3 4K Alpine Lake Spotlight */
+.win-screen.scene-bloom {
+  background: url("../assets/img/sim/win11-bloom.jpg") center/cover no-repeat !important;
+}
+.win-screen.scene-bloom.wall-alt-bloom {
+  background: url("../assets/img/sim/win11-spotlight.jpg") center/cover no-repeat !important;
+}
+
+/* Dedicated Cinema HUD Strip ABOVE the Monitor (NEVER overlaps Start/Taskbar/Windows!) */
+.sim-hud-bar {
+  max-width: 960px;
+  margin: 0 auto 9px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  background: rgba(11, 17, 30, 0.84);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #F8FAFC;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-height: 40px;
+  z-index: 5;
+  position: relative;
+}
+.sim-hud-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #E2E8F0;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+.sim-hud-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #2563EB;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.sim-hud-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+/* Docked KeyOSD inside Cinema HUD Bar (no longer floating over desktop windows!) */
+.sim-hud-bar .win-key-osd {
+  position: static !important;
+  transform: none !important;
+  padding: 3px 9px;
+  background: rgba(30, 41, 59, 0.92);
+  box-shadow: none;
+  border-radius: 8px;
+  opacity: 0;
+  display: none;
+}
+.sim-hud-bar .win-key-osd.visible {
+  opacity: 1;
+  display: inline-flex;
+}
+.sim-wall-btn {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+  color: #E2E8F0;
+  border-radius: 7px;
+  padding: 3px 9px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms;
+}
+.sim-wall-btn:hover {
+  background: rgba(56, 189, 248, 0.28);
+  border-color: #7DD3FC;
+}
+
+/* Terminal Syntax Highlighting for Beginner Clarity */
+.syn-verb { color: #FDE047; font-weight: 800; }
+.syn-flag { color: #38BDF8; font-weight: 700; }
+.syn-str  { color: #86EFAC; }
+.syn-op   { color: #F472B6; font-weight: 800; }
+
+/* Video-Style Continuous Playback Scrubber */
+.anim-video-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 2px 4px;
+}
+.anim-video-bar .anim-timeline {
+  flex: 1;
+  margin: 0;
+}
+.anim-timecode {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-soft);
+  white-space: nowrap;
+}
+.anim-timeline-fill {
+  transition: width 90ms linear !important;
+}
+
+/* Dynamic Crisp Before/After Mini-Monitors (16:9 edge-to-edge at ANY screen width) */
+.ba-viewport {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: #070E1C;
+  margin-top: 6px;
+  position: relative;
+}
+.ba-scale {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 760px !important;
+  height: 427.5px !important;
+  transform: scale(var(--ba-s, 0.45)) !important;
+  transform-origin: top left !important;
+  pointer-events: none;
+}
+.ba-scale .win-screen {
+  width: 760px !important;
+  height: 427.5px !important;
+  min-height: 427.5px !important;
+  border-radius: 0;
+}
+
+/* Responsive Mechanical Keyboard Horizontal Touch Track on Mobile Phones */
+.vkbd-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+.vkbd-mobile-hint {
+  display: none;
+  font-size: 0.72rem;
+  color: var(--text-soft);
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* Dual-Monitor Realistic Bezel Cards */
+.dual-mon-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 94%;
+  z-index: 6;
+}
+.mini-bezel-mon {
+  background: #0D1117;
+  border: 2px solid #475569;
+  border-radius: 9px;
+  padding: 5px 5px 4px;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+.mini-bezel-scr {
+  border-radius: 5px;
+  padding: 12px 10px;
+  min-height: 112px;
+  background: url("../assets/img/sim/win11-bloom.jpg") center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.76rem;
+}
+.mini-bezel-stand {
+  width: 34%;
+  height: 5px;
+  margin: 4px auto 0;
+  border-radius: 999px;
+  background: #94A3B8;
+}
+
+/* ── Smart TV / 4K Large Screen Workstation Scaling ─────────────────────── */
+@media (min-width: 1800px) {
+  .sim-hud-bar,
+  .sim-studio-env .sim-stage-shell { max-width: 1240px; }
+  .win-screen { height: clamp(410px, 48vh, 530px); }
+}
+@media (min-width: 2400px) {
+  .sim-hud-bar,
+  .sim-studio-env .sim-stage-shell { max-width: 1580px; }
+  .win-screen { height: clamp(510px, 50vh, 670px); }
+}
+
+/* ── Tablet & Phone Anti-Overlap Rules ──────────────────────────────────── */
+@media (max-width: 680px) {
+  .vkbd-mobile-hint { display: block; }
+  .vkbd-scroll .vkbd { min-width: 560px; }
+  .sim-hud-bar { padding: 6px 9px; gap: 6px; }
+  .sim-hud-step { font-size: 0.75rem; flex-basis: 100%; }
+  .sim-hud-right { width: 100%; justify-content: space-between; }
+  .win-screen {
+    height: auto !important;
+    min-height: 280px !important;
+  }
+  .win-desktop-area {
+    min-height: 240px;
+    padding: 8px 6px 12px;
+  }
+  /* Prevent desktop icons from colliding with windows on narrow phone screens */
+  .win-icons-col {
+    display: none !important;
+  }
+  .dual-mon-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .w11-flyout.fly-left,
+  .w11-flyout.fly-right,
+  .w11-flyout.fly-center,
+  .w11-flyout.fly-tall-left {
+    left: 6px !important;
+    right: 6px !important;
+    width: auto !important;
+    transform: none !important;
+    max-width: none !important;
+  }
+  .ba-wipe-wrap .win-screen {
+    height: 260px !important;
+    min-height: 260px !important;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .sim-studio-env { padding: 8px 10px 14px; }
+  .win-screen { height: auto !important; min-height: 225px !important; }
+  .sim-stage-shell::before, .sim-stage-shell::after { display: none; }
 }

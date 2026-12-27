@@ -40,6 +40,21 @@
     if (blk.kind === "colophon_line") {
       return `<p class="text-sm text-muted" style="margin:6px 0;text-align:center;">${WU.esc(blk.text)}</p>`;
     }
+    if (blk.kind === "qr_box") {
+      const bodyLines = (blk.lines || []).slice(1).filter((ln) => !ln.startsWith("http"));
+      return `
+        <div class="callout safe qr-book-box" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+          <a href="${WU.esc(blk.url || "#/")}" target="_blank" rel="noopener" style="flex-shrink:0;display:block;background:#fff;padding:6px;border-radius:10px;border:1px solid var(--border);box-shadow:var(--shadow-sm);">
+            <img src="${WU.esc(blk.image || "assets/img/book-qr.png")}" alt="Windows Ustasi QR kod" style="width:92px;height:92px;display:block;" />
+          </a>
+          <div style="flex:1;min-width:210px;">
+            <div class="callout-title" style="color:var(--brand-700);">${WU.esc(blk.title)}</div>
+            ${bodyLines.map((ln) => `<div class="text-sm" style="margin:3px 0;">${WU.esc(ln)}</div>`).join("")}
+            ${blk.url ? `<div class="mt-2"><a href="${WU.esc(blk.url)}" target="_blank" rel="noopener" class="fw-bold" style="font-family:var(--font-mono);font-size:0.84rem;word-break:break-all;">${WU.esc(blk.url)}</a></div>` : ""}
+          </div>
+        </div>
+      `;
+    }
     if (blk.kind === "box") {
       const cls = blk.boxType === "warning" ? "danger"
         : blk.boxType === "highlights" ? "highlights"

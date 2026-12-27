@@ -16,14 +16,14 @@ sys.stdout.reconfigure(encoding="utf-8")
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 BASE = "http://localhost:8080/"
 SCRATCH = Path(r"C:\Users\azizb\.gemini\antigravity\brain\08ebba01-b689-49fa-9784-fc8c62df7dba\scratch")
-PROFILE = SCRATCH / "edge_qa_v7"
-SHOTS = SCRATCH / "screenshots_v7"
+PROFILE = SCRATCH / "edge_qa_v8"
+SHOTS = SCRATCH / "screenshots_v8"
 PROFILE.mkdir(parents=True, exist_ok=True)
 SHOTS.mkdir(parents=True, exist_ok=True)
 
 ROUTES_TO_ASSERT = [
     ("#/", ["577", "100%", "Windows Ustasi", "MEHNATKA"]),
-    ("#/book/2", ["MUNDARIJA", "ŞARTLI BELGILAR", "2 / 36"]),
+    ("#/book/2", ["MUNDARIJA", "ŞARTLI BELGILAR", "2 / 36", "QR kod", "azizbekce.github.io/MasterOfWindows"]),
     ("#/book/3", ["KLAVIATURA KOMBINATSIYALARI", "Win + E", "Animatsiyani köriş"]),
     ("#/book/12", ["WIN + R BUYRUQLARI", "%temp%", "perfmon /rel"]),
     ("#/book/25", ["Şaxsiy qaydlar", "CMD amaliy zanjirlari"]),

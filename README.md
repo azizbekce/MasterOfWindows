@@ -1,20 +1,22 @@
-# Windows Ustasi — Raqamli kitob va Interaktiv O‘rganish Platformasi
+# Windows Ustasi — Raqamli kitob va Interaktiv Örganiş Platformasi
 
-**Manba:** MEHNATKAŞ O‘quv Markazi — “Windows Ustasi” (36 sahifa, DOCX + PDF).
+**Manba:** MEHNATKAŞ Öquv Markazi — “Windows Ustasi” (CE naşri, 36 sahifa, DOCX + PDF, QR kodli).  
+**Onlayn platforma (GitHub Pages):** https://azizbekce.github.io/MasterOfWindows/
 
-## Ishga tushirish
+## Işga tuşiriş
 
-1. **Eng oson yo‘l:** `ishga_tushirish.bat` faylini ikki marta bosing — brauzerda `http://localhost:8080` ochiladi.
-2. **Terminal orqali:**
+1. **Onlayn:** https://azizbekce.github.io/MasterOfWindows/ manzilini telefon, planşet, kompyuter yoki Smart TV brauzerida ocing.
+2. **Lokal serverda:** `ishga_tushirish.bat` faylini ikki marta bosing yoki terminalda:
    ```powershell
    python server.py
    ```
-3. **Serversiz (oflayn):** `index.html` faylini to‘g‘ridan-to‘g‘ri brauzerda ochishingiz ham mumkin.
+   Brauzerda `http://localhost:8080` ociladi.
+3. **Serversiz (oflayn):** `index.html` faylini töğridan-töğri brauzerda ocişingiz ham mumkin.
 
 ## Asosiy imkoniyatlar
 
-- **To‘liq 36 sahifali Raqamli kitob** — Mundarija, boblar, sahifa navigatsiyasi, bob bo‘yicha o‘qish, xatcho‘plar va Shaxsiy qaydlar.
-- **100% qamrov (`docs/QAMROV_ROYXATI.md`)** — 577 ta o‘rgatiladigan alohida element, 129 ta sub-variant, 52 ta quticha, 6 ta Amaliy mashq va 5 ta o‘z-o‘zini tekshirish.
-- **3 ta mustaqil rejim** — A. Ko‘rish (animatsiya + sekin batafsil rejim + Oldin/Keyin), B. Bajarib ko‘rish (virtual/haqiqiy klaviatura, sichqoncha, touchpad, xavfsiz CMD/PowerShell sandbox), C. Test.
-- **Xavfsizlik** — barcha buyruqlar soxta demo muhitida ishlaydi; `XAVFLI!` buyruqlar qaytariladigan demo; parol/kalit chiqaradigan 7 ta band maxfiylik himoyasida bloklangan.
-- **Qo‘shimcha** — Kartochkalar, quiz, CMD↔PS moslashtirish, tartibga solish, SRS qayta eslash, 18 ta real muammo→yechim, Windows 10/11 farqlari, chop etishga tayyor A4 varaqalar, Proyektor rejimi va Asl PDF ko‘rish/yuklab olish.
+- **Töliq 36 sahifali Raqamli kitob** — Mundarija, QR kod bloklari, boblar, sahifa navigatsiyasi, bob böyica öqiş, xatcöplar va Şaxsiy qaydlar.
+- **100% qamrov (`docs/QAMROV_ROYXATI.md`)** — **577** ta örgatiladigan alohida element, **198** ta ajratilgan sub-variant, **53** ta qutica, **6** ta Amaliy maşq va **5** ta öz-özini tekşiriş.
+- **3 ta mustaqil rejim** — **A. Köriş** (4K fotorealistik Windows 11 studiya animatsiyasi + 1-2-3 sodda qadamlar + Oldin/Keyin surgisi), **B. Bajarib köriş** (virtual va haqiqiy klaviatura RU/UZ/EN, 3D simsiz sicqonca, CNC Ultrabook touchpad, xavfsiz Win+R / CMD / PowerShell sandbox), **C. Test**.
+- **Xavfsizlik** — barca buyruqlar haqiqiy tizimdan ajratilgan soxta demo muhitida işlaydi; `XAVFLI!` buyruqlar qaytariladigan demo tasdiği ostida; parol/kalit ciqaradigan 7 ta band maxfiylik himoyasida bloklangan.
+- **Moslaşuvcan dizayn** — Telefon (`320px+`), Planşet, Noutbuk/PC, Proyektor va 4K Smart TV ekranlariga töliq moslaşgan.

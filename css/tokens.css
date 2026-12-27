@@ -189,3 +189,39 @@ code, pre, kbd { font-family: var(--font-mono); }
   outline: 3px solid var(--brand-500);
   outline-offset: 2px;
 }
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   Smart TV (1080p / 2K / 4K) & Landscape Phone Scaling
+   ═══════════════════════════════════════════════════════════════════════════ */
+@media (min-width: 1800px) {
+  :root {
+    --topbar-h: 74px;
+    --sidebar-w: 304px;
+    --tap-min: 50px;
+  }
+  html {
+    font-size: calc(18px * var(--font-scale));
+  }
+}
+
+@media (min-width: 2400px) {
+  :root {
+    --topbar-h: 88px;
+    --sidebar-w: 356px;
+    --tap-min: 58px;
+  }
+  html {
+    font-size: calc(22px * var(--font-scale));
+  }
+  :focus-visible {
+    outline: 4px solid #38BDF8;
+    outline-offset: 3px;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  :root {
+    --topbar-h: 48px;
+  }
+}

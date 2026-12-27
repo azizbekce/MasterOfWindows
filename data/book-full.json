@@ -89,7 +89,7 @@
           "page": 3
         },
         {
-          "title": "Windows 11'ga xos kombinatsiyalar",
+          "title": "Windows 11’ga xos kombinatsiyalar",
           "sourceOriginal": "Windows 11'ga xos kombinatsiyalar",
           "chapter": 1,
           "page": 5
@@ -512,7 +512,7 @@
     {
       "badge": "(Admin) / [W11]",
       "level": "Huquq / Versiya",
-      "meaning": "(Admin) — Ctrl+Şift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10.",
+      "meaning": "(Admin) — Ctrl+Shift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10.",
       "safety": "info"
     }
   ],
@@ -590,6 +590,25 @@
       "sourceOriginal": "Umumiy xavfsizlik qoidasi\nQöllanmadagi buyruqlarni faqat özingizning kompyuteringizda yoki öqituvçi ruxsati bilan işlating. Boşqa şaxsning kompyuteri, Wi-Fi paroli yoki hisobiga ruxsatsiz kirişga urinmang. Sariq va qizil buyruqlardan oldin muhim fayllarni zaxiralang va Tiklaş nuqtasini yarating."
     },
     {
+      "id": "BOX-QR-01",
+      "chapter": 0,
+      "subsection": "Şartli belgilar va xavfsizlik darajalari",
+      "page": 2,
+      "type": "qr",
+      "fill": "EFF6FF",
+      "leftBorder": "1256C9",
+      "title": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+      "lines": [
+        "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+        "QR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya ociladi, testlar yecib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.",
+        "https://azizbekce.github.io/MasterOfWindows/"
+      ],
+      "url": "https://azizbekce.github.io/MasterOfWindows/",
+      "image": "assets/img/book-qr.png",
+      "rawText": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/",
+      "sourceOriginal": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/"
+    },
+    {
       "id": "BOX-04",
       "chapter": 1,
       "subsection": "Sicqonca bilan asosiy amallar va ğildirak sirlari",
@@ -616,7 +635,7 @@
       "lines": [
         "Eng foydalilari — Asosiy",
         "Win + E va Win + D — Avval Fayllar oynasini ociş (Win+E), söng oynalarni yaşirib Iş stoliga ötiş (Win+D)",
-        "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Şift+S) va uni Clipboard tarixida köriş (Win+V)",
+        "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Shift+S) va uni Clipboard tarixida köriş (Win+V)",
         "Win + L — Ekranni darhol qulflaş yoki hisobni almaştiriş",
         "Win + X — Start tugmasining maxfiy tezkor tizim menyusi",
         "Alt + Shift / Ctrl + Shift / Win + Space — Klaviatura yozuv tilini almaştiriş",
@@ -817,7 +836,7 @@
       "lines": [
         "Touchpadni sozlaş va qulflaş",
         "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang.",
-        "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi."
+        "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
       ],
       "rawText": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
       "sourceOriginal": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
@@ -2798,7 +2817,7 @@
               },
               {
                 "caption": "Amalni bajaring: Shift + Wheel.",
-                "slowDetail": "Sicqoncada ‘Şift + Wheel’ amalini aniq bajaring. Ekrandagi tugma yoritiladi.",
+                "slowDetail": "Sicqoncada ‘Shift + Wheel’ amalini aniq bajaring. Ekrandagi tugma yoritiladi.",
                 "pointerTarget": "target-item",
                 "keys": [
                   "Shift + Wheel"
@@ -3393,7 +3412,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Nega şu tugmalar?",
-        "text": "‘S’ harfi kitobda körsatilgan ‘Searc’ sözi bilan boğliq — şunday eslab qoliş oson!",
+        "text": "‘S’ harfi kitobda körsatilgan ‘Search’ sözi bilan boğliq — şunday eslab qoliş oson!",
         "hasConfirmedLetter": true
       },
       "quiz": {
@@ -3468,7 +3487,7 @@
           },
           {
             "caption": "Endi bosing: S.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -3508,7 +3527,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Nega şu tugmalar?",
-        "text": "‘S’ harfi kitobda körsatilgan ‘Screenşot’ sözi bilan boğliq — şunday eslab qoliş oson!",
+        "text": "‘S’ harfi kitobda körsatilgan ‘Screenshot’ sözi bilan boğliq — şunday eslab qoliş oson!",
         "hasConfirmedLetter": true
       },
       "quiz": {
@@ -5424,7 +5443,7 @@
           },
           {
             "caption": "Endi bosing: 1.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘1’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘1’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -5761,7 +5780,7 @@
           },
           {
             "caption": "Endi bosing: Enter.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Enter’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Enter’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -5876,7 +5895,7 @@
           },
           {
             "caption": "Endi bosing: Shift.",
-            "slowDetail": "‘Alt + Shift yoki Ctrl’ uşlab turilgan holda ‘Şift’ ni bir marta bosing.",
+            "slowDetail": "‘Alt + Shift yoki Ctrl’ uşlab turilgan holda ‘Shift’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Alt",
@@ -5941,7 +5960,7 @@
               },
               {
                 "caption": "Endi bosing: Shift.",
-                "slowDetail": "‘Alt’ uşlab turilgan holda ‘Şift’ ni bir marta bosing.",
+                "slowDetail": "‘Alt’ uşlab turilgan holda ‘Shift’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Alt",
@@ -6006,7 +6025,7 @@
               },
               {
                 "caption": "Endi bosing: Shift.",
-                "slowDetail": "‘Ctrl’ uşlab turilgan holda ‘Şift’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl’ uşlab turilgan holda ‘Shift’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -6044,10 +6063,10 @@
         "editionNote": "",
         "diffNote": ""
       },
-      "sourceUncertainty": "Manbada sozlamada Alt+Şift va Ctrl+Şift dan faqat bittasi faol bölişi, Win+Space esa doim işlaşi qayd etilgan.",
+      "sourceUncertainty": "Manbada sozlamada Alt+Shift va Ctrl+Shift dan faqat bittasi faol bölişi, Win+Space esa doim işlaşi qayd etilgan.",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Alt + Shift yoki Ctrl + Şift’ → Tilni almaştiriş (Language).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Alt + Shift yoki Ctrl + Shift’ → Tilni almaştiriş (Language).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -6236,7 +6255,7 @@
           },
           {
             "caption": "Endi bosing: B.",
-            "slowDetail": "‘Win + Ctrl + Şift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Ctrl + Shift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -6521,7 +6540,7 @@
     {
       "id": "CH1-W11-01",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 1,
       "page": 5,
@@ -6633,7 +6652,7 @@
     {
       "id": "CH1-W11-02",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 2,
       "page": 5,
@@ -6745,7 +6764,7 @@
     {
       "id": "CH1-W11-03",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 3,
       "page": 5,
@@ -6857,7 +6876,7 @@
     {
       "id": "CH1-W11-04",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 4,
       "page": 5,
@@ -6969,7 +6988,7 @@
     {
       "id": "CH1-W11-05",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 5,
       "page": 5,
@@ -7022,7 +7041,7 @@
           },
           {
             "caption": "Endi bosing: R.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -7085,7 +7104,7 @@
     {
       "id": "CH1-W11-06",
       "chapter": 1,
-      "sectionTitle": "Windows 11'ga xos kombinatsiyalar",
+      "sectionTitle": "Windows 11’ga xos kombinatsiyalar",
       "tableType": "shortcut",
       "num": 6,
       "page": 5,
@@ -7164,7 +7183,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + Öng klik’ → Töliq kontekst menyu [W11].",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + Öng klik’ → Töliq kontekst menyu [W11].",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -8493,7 +8512,7 @@
           },
           {
             "caption": "Endi bosing: Left / Right.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -8561,7 +8580,7 @@
               },
               {
                 "caption": "Endi bosing: Left.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -8630,7 +8649,7 @@
               },
               {
                 "caption": "Endi bosing: Right.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -8969,7 +8988,7 @@
           },
           {
             "caption": "Endi bosing: M.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘M’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘M’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -9195,7 +9214,7 @@
           },
           {
             "caption": "Endi bosing: Tab.",
-            "slowDetail": "‘Alt + Şift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
+            "slowDetail": "‘Alt + Shift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Alt",
@@ -9869,7 +9888,7 @@
           },
           {
             "caption": "Endi bosing: Esc.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Esc’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Esc’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -10193,7 +10212,7 @@
           },
           {
             "caption": "Endi bosing: Tab.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -10232,7 +10251,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + Tab’ → Oldingi tugmaga qaytiş.",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + Tab’ → Oldingi tugmaga qaytiş.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -10897,7 +10916,7 @@
           },
           {
             "caption": "Endi bosing: F10 yoki Menu.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘F10 yoki Menu’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘F10 yoki Menu’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -10961,7 +10980,7 @@
               },
               {
                 "caption": "Endi bosing: F10.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘F10’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘F10’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -11053,7 +11072,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + F10 yoki Menu’ → Öng klik menyusi (Right-click).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + F10 yoki Menu’ → Öng klik menyusi (Right-click).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -12058,7 +12077,7 @@
       "page": 7,
       "command": "Ctrl + Shift + V",
       "purpose": "Toza holda joylaş (Paste Plain)",
-      "explanation": "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Şift+C dan söng format qöllaydi).",
+      "explanation": "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi).",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "7 | Ctrl + Shift + V | Toza holda joylaş (Paste Plain) | Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi).",
@@ -12105,7 +12124,7 @@
           },
           {
             "caption": "Endi bosing: V.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘V’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘V’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -12157,7 +12176,7 @@
           "Ctrl + Z"
         ],
         "answerIndex": 1,
-        "explanation": "Töğri javob: Ctrl + Shift + V. Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Şift+C dan söng format qöllaydi)."
+        "explanation": "Töğri javob: Ctrl + Shift + V. Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi)."
       },
       "locations": [
         "#/book/7",
@@ -12334,7 +12353,7 @@
           },
           {
             "caption": "Endi bosing: Z.",
-            "slowDetail": "‘Ctrl + Y yoki Ctrl + Şift’ uşlab turilgan holda ‘Z’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Y yoki Ctrl + Shift’ uşlab turilgan holda ‘Z’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -12468,7 +12487,7 @@
               },
               {
                 "caption": "Endi bosing: Z.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Z’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Z’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -14433,7 +14452,7 @@
           },
           {
             "caption": "Endi bosing: F3.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -14472,7 +14491,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + F3’ → Katta-kicik harf (Change Case).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + F3’ → Katta-kicik harf (Change Case).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -14619,7 +14638,7 @@
               },
               {
                 "caption": "Endi bosing: ..",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘.’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘.’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -14873,7 +14892,7 @@
               },
               {
                 "caption": "Endi bosing: ,.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘,’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘,’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -15058,7 +15077,7 @@
           },
           {
             "caption": "Endi bosing: =.",
-            "slowDetail": "‘Ctrl + = / Ctrl + Şift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + = / Ctrl + Shift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -15192,7 +15211,7 @@
               },
               {
                 "caption": "Endi bosing: =.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -15577,7 +15596,7 @@
       "page": 8,
       "command": "Ctrl + Shift + C",
       "purpose": "Uslubni nusxalaş (Word: Format Painter)",
-      "explanation": "Word da matn formatini nusxalaydi (keyin Ctrl+Şift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi.",
+      "explanation": "Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi.",
       "safetyLevel": "safe",
       "sourceFill": "F8F9FA",
       "sourceOriginal": "14 | Ctrl + Shift + C | Uslubni nusxalaş (Word: Format Painter) | Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi.",
@@ -15624,7 +15643,7 @@
           },
           {
             "caption": "Endi bosing: C.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -15676,7 +15695,7 @@
           "Ctrl + Shift + C"
         ],
         "answerIndex": 3,
-        "explanation": "Töğri javob: Ctrl + Shift + C. Word da matn formatini nusxalaydi (keyin Ctrl+Şift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
+        "explanation": "Töğri javob: Ctrl + Shift + C. Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
       },
       "locations": [
         "#/book/8",
@@ -16142,7 +16161,7 @@
           },
           {
             "caption": "Endi bosing: N.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘N’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘N’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -16481,7 +16500,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + sicqonca’ → Oraliqni tanlaş (Range select).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + sicqonca’ → Oraliqni tanlaş (Range select).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -17780,7 +17799,7 @@
           },
           {
             "caption": "Endi bosing: Delete.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘Delete’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘Delete’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -17819,7 +17838,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + Delete’ → Butunlay öciriş (Permanent).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + Delete’ → Butunlay öciriş (Permanent).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -18791,7 +18810,7 @@
           },
           {
             "caption": "Endi bosing: Left / Right / Up / Down.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘Left / Right / Up / Down’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘Left / Right / Up / Down’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -18855,7 +18874,7 @@
               },
               {
                 "caption": "Endi bosing: Left.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -18920,7 +18939,7 @@
               },
               {
                 "caption": "Endi bosing: Right.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -18985,7 +19004,7 @@
               },
               {
                 "caption": "Endi bosing: Up.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘Up’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘Up’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -19050,7 +19069,7 @@
               },
               {
                 "caption": "Endi bosing: Down.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘Down’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘Down’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -19091,7 +19110,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + Left / Right / Up / Down’ → Sicqoncasiz matn tanlaş.",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + Left / Right / Up / Down’ → Sicqoncasiz matn tanlaş.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -19166,7 +19185,7 @@
           },
           {
             "caption": "Endi bosing: Left / Right.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -19234,7 +19253,7 @@
               },
               {
                 "caption": "Endi bosing: Left.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -19303,7 +19322,7 @@
               },
               {
                 "caption": "Endi bosing: Right.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -19789,7 +19808,7 @@
       "page": 10,
       "command": "Win + Shift + S (yoki R)",
       "purpose": "Kerakli qismni rasm/video oliş",
-      "explanation": "Ekrandan tanlangan joyni skrinşot qiladi; Win+Şift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi.",
+      "explanation": "Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi.",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "1 | Win + Shift + S (yoki R) | Kerakli qismni rasm/video oliş | Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi.",
@@ -19836,7 +19855,7 @@
           },
           {
             "caption": "Endi bosing: S.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -19904,7 +19923,7 @@
               },
               {
                 "caption": "Endi bosing: S.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -19973,7 +19992,7 @@
               },
               {
                 "caption": "Endi bosing: R.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -20027,7 +20046,7 @@
           "Ctrl + I"
         ],
         "answerIndex": 0,
-        "explanation": "Töğri javob: Win + Shift + S (yoki R). Ekrandan tanlangan joyni skrinşot qiladi; Win+Şift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
+        "explanation": "Töğri javob: Win + Shift + S (yoki R). Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
       },
       "locations": [
         "#/book/10",
@@ -21112,7 +21131,7 @@
           },
           {
             "caption": "Endi bosing: Tab.",
-            "slowDetail": "‘Ctrl + Tab / Ctrl + Şift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Tab / Ctrl + Shift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -21246,7 +21265,7 @@
               },
               {
                 "caption": "Endi bosing: Tab.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Tab’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -21836,7 +21855,7 @@
           },
           {
             "caption": "Endi bosing: T.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -21903,12 +21922,12 @@
       "num": 7,
       "page": 10,
       "command": "Ctrl + D / Ctrl + Shift + D",
-      "purpose": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)",
-      "explanation": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)",
+      "purpose": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)",
+      "explanation": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "7 | Ctrl + D / Ctrl + Shift + D | Saytni Xatçöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma oçiq tabni)",
-      "purposeSimple": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni).",
+      "purposeSimple": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni).",
       "keySpec": {
         "hold": [
           "Ctrl",
@@ -21930,7 +21949,7 @@
       "sceneSpec": {
         "sceneType": "browser",
         "beforeState": "‘Brauzer (Chrome / Edge / Firefox)’ ociq — amal hali bajarilmagan.",
-        "afterState": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni).",
+        "afterState": "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni).",
         "steps": [
           {
             "caption": "Iş joyiga e’tibor bering: Brauzer (Chrome / Edge / Firefox).",
@@ -21954,7 +21973,7 @@
           },
           {
             "caption": "Endi bosing: D.",
-            "slowDetail": "‘Ctrl + D / Ctrl + Şift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + D / Ctrl + Shift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -21966,7 +21985,7 @@
             "transition": "action"
           },
           {
-            "caption": "Natija: Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni).",
+            "caption": "Natija: Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni).",
             "slowDetail": "Ekranda yuz bergan özgarişni köring va xohlasangiz ‘Bajarib köriş’ rejimiga öting.",
             "pointerTarget": "result-area",
             "keys": [],
@@ -22088,7 +22107,7 @@
               },
               {
                 "caption": "Endi bosing: D.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -22130,11 +22149,11 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Ctrl + D / Ctrl + Shift + D’ → Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Ctrl + D / Ctrl + Shift + D’ → Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni).",
         "hasConfirmedLetter": false
       },
       "quiz": {
-        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nSaytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni).",
+        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nSaytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni).",
         "options": [
           "Ctrl + ğildirak (Scroll)",
           "Win + E",
@@ -22142,7 +22161,7 @@
           "Ctrl + F4"
         ],
         "answerIndex": 2,
-        "explanation": "Töğri javob: Ctrl + D / Ctrl + Shift + D. Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)"
+        "explanation": "Töğri javob: Ctrl + D / Ctrl + Shift + D. Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)"
       },
       "locations": [
         "#/book/10",
@@ -22205,7 +22224,7 @@
           },
           {
             "caption": "Endi bosing: B.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -22542,7 +22561,7 @@
           },
           {
             "caption": "Endi bosing: Delete.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Delete’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Delete’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -22663,7 +22682,7 @@
           },
           {
             "caption": "Endi bosing: P.",
-            "slowDetail": "‘Ctrl + Shift + N / Ctrl + Şift’ uşlab turilgan holda ‘P’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift + N / Ctrl + Shift’ uşlab turilgan holda ‘P’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -22733,7 +22752,7 @@
               },
               {
                 "caption": "Endi bosing: N.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘N’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘N’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -22802,7 +22821,7 @@
               },
               {
                 "caption": "Endi bosing: P.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘P’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘P’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -23219,7 +23238,7 @@
               },
               {
                 "caption": "Endi bosing: R.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘R’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -23498,7 +23517,7 @@
           },
           {
             "caption": "Endi bosing: I.",
-            "slowDetail": "‘F12 yoki Ctrl + Şift’ uşlab turilgan holda ‘I’ ni bir marta bosing.",
+            "slowDetail": "‘F12 yoki Ctrl + Shift’ uşlab turilgan holda ‘I’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "F12 yoki Ctrl",
@@ -23617,7 +23636,7 @@
               },
               {
                 "caption": "Endi bosing: I.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘I’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘I’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -23686,12 +23705,12 @@
       "num": 17,
       "page": 10,
       "command": "Ctrl + Shift + J / Ctrl + U",
-      "purpose": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)",
-      "explanation": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)",
+      "purpose": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)",
+      "explanation": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)",
       "safetyLevel": "safe",
       "sourceFill": "FFFFFF",
       "sourceOriginal": "17 | Ctrl + Shift + J / Ctrl + U | Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)",
-      "purposeSimple": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U).",
+      "purposeSimple": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U).",
       "keySpec": {
         "hold": [
           "Ctrl",
@@ -23713,7 +23732,7 @@
       "sceneSpec": {
         "sceneType": "browser",
         "beforeState": "‘Brauzer (Chrome / Edge / Firefox)’ ociq — amal hali bajarilmagan.",
-        "afterState": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U).",
+        "afterState": "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U).",
         "steps": [
           {
             "caption": "Iş joyiga e’tibor bering: Brauzer (Chrome / Edge / Firefox).",
@@ -23749,7 +23768,7 @@
             "transition": "action"
           },
           {
-            "caption": "Natija: Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U).",
+            "caption": "Natija: Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U).",
             "slowDetail": "Ekranda yuz bergan özgarişni köring va xohlasangiz ‘Bajarib köriş’ rejimiga öting.",
             "pointerTarget": "result-area",
             "keys": [],
@@ -23806,7 +23825,7 @@
               },
               {
                 "caption": "Endi bosing: J.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘J’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘J’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -23875,7 +23894,7 @@
               },
               {
                 "caption": "Endi bosing: K.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘K’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘K’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -23944,7 +23963,7 @@
               },
               {
                 "caption": "Endi bosing: C.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -24051,11 +24070,11 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Ctrl + Shift + J / Ctrl + U’ → Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Ctrl + Shift + J / Ctrl + U’ → Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U).",
         "hasConfirmedLetter": false
       },
       "quiz": {
-        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nBrauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U).",
+        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nBrauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U).",
         "options": [
           "Ctrl + J",
           "Ctrl + Shift + Delete",
@@ -24063,7 +24082,7 @@
           "Win + U"
         ],
         "answerIndex": 2,
-        "explanation": "Töğri javob: Ctrl + Shift + J / Ctrl + U. Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)"
+        "explanation": "Töğri javob: Ctrl + Shift + J / Ctrl + U. Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)"
       },
       "locations": [
         "#/book/10",
@@ -24078,12 +24097,12 @@
       "num": 18,
       "page": 10,
       "command": "Space / Shift + Space",
-      "purpose": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş",
-      "explanation": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş",
+      "purpose": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş",
+      "explanation": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş",
       "safetyLevel": "safe",
       "sourceFill": "F8F9FA",
       "sourceOriginal": "18 | Space / Shift + Space | Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş",
-      "purposeSimple": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş.",
+      "purposeSimple": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş.",
       "keySpec": {
         "hold": [
           "Space / Shift"
@@ -24101,7 +24120,7 @@
       "sceneSpec": {
         "sceneType": "browser",
         "beforeState": "‘Brauzer (Chrome / Edge / Firefox)’ ociq — amal hali bajarilmagan.",
-        "afterState": "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş.",
+        "afterState": "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş.",
         "steps": [
           {
             "caption": "Iş joyiga e’tibor bering: Brauzer (Chrome / Edge / Firefox).",
@@ -24123,7 +24142,7 @@
           },
           {
             "caption": "Endi bosing: Space.",
-            "slowDetail": "‘Space / Şift’ uşlab turilgan holda ‘Space’ ni bir marta bosing.",
+            "slowDetail": "‘Space / Shift’ uşlab turilgan holda ‘Space’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Space / Shift",
@@ -24133,7 +24152,7 @@
             "transition": "action"
           },
           {
-            "caption": "Natija: Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş.",
+            "caption": "Natija: Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş.",
             "slowDetail": "Ekranda yuz bergan özgarişni köring va xohlasangiz ‘Bajarib köriş’ rejimiga öting.",
             "pointerTarget": "result-area",
             "keys": [],
@@ -24196,7 +24215,7 @@
         },
         {
           "id": "CH1-BRW-18-V2",
-          "label": "Yuqoriga (Şift+Space)",
+          "label": "Yuqoriga (Shift+Space)",
           "command": "Shift + Space",
           "purposeSimple": "Sahifani bir ekran yuqoriga suradi.",
           "keySpec": {
@@ -24238,7 +24257,7 @@
               },
               {
                 "caption": "Endi bosing: Space.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘Space’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘Space’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -24279,11 +24298,11 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Space / Shift + Space’ → Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş.",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Space / Shift + Space’ → Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş.",
         "hasConfirmedLetter": false
       },
       "quiz": {
-        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nSahifani bir ekran pastga / yuqoriga (Şift+Space) suriş.",
+        "question": "Quyidagi vazifa ucun qaysi tugmalar kombinatsiyasi işlatiladi?\nSahifani bir ekran pastga / yuqoriga (Shift+Space) suriş.",
         "options": [
           "Ctrl + E",
           "Space / Shift + Space",
@@ -24291,7 +24310,7 @@
           "Win + Shift + R"
         ],
         "answerIndex": 1,
-        "explanation": "Töğri javob: Space / Shift + Space. Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş"
+        "explanation": "Töğri javob: Space / Shift + Space. Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş"
       },
       "locations": [
         "#/book/10",
@@ -24951,7 +24970,7 @@
           },
           {
             "caption": "Endi bosing: > / < hamda . va ,.",
-            "slowDetail": "‘Şift’ uşlab turilgan holda ‘> / < hamda . va ,’ ni bir marta bosing.",
+            "slowDetail": "‘Shift’ uşlab turilgan holda ‘> / < hamda . va ,’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Shift",
@@ -25015,7 +25034,7 @@
               },
               {
                 "caption": "Endi bosing: ..",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘.’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘.’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -25080,7 +25099,7 @@
               },
               {
                 "caption": "Endi bosing: ,.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘,’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘,’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -25223,7 +25242,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Şift + > / < hamda . va ,’ → YouTube: tezlik (Shift+>/<); pauzada kadrma-kadr (. va ,).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘Shift + > / < hamda . va ,’ → YouTube: tezlik (Shift+>/<); pauzada kadrma-kadr (. va ,).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -26948,7 +26967,7 @@
       "page": 11,
       "command": "Win + I → Touchpad / Fn + F5–F9",
       "purpose": "Touchpadni sozlaş va tez öciriş/yoqiş",
-      "explanation": "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang. Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi.",
+      "explanation": "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang. Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
       "safetyLevel": "safe",
       "sourceBoxId": "BOX-16",
       "sourceOriginal": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
@@ -27143,7 +27162,7 @@
         "editionNote": "",
         "diffNote": "Windows 11: Bluetooth & devices → Touchpad; Windows 10: Devices → Touchpad."
       },
-      "sourceUncertainty": "Manbada tez öciriş tugmasi modelga qarab Fn+F5/F6/F7/F9 deb berilgan va jestlar ‘Precision Toucpad’ drayveriga boğliq ekani yozilgan.",
+      "sourceUncertainty": "Manbada tez öciriş tugmasi modelga qarab Fn+F5/F6/F7/F9 deb berilgan va jestlar ‘Precision Touchpad’ drayveriga boğliq ekani yozilgan.",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
         "text": "Barmoqlar soniga qarang: 1 — bosiş/sudraş, 2 — öng klik/scroll/zoom, 3 — oynalar, 4 — virtual iş stollari.",
@@ -28040,7 +28059,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘mdsced’ natijasi ocildi: RAM xotirani tekşiriş.",
+        "afterState": "‘mdsched’ natijasi ocildi: RAM xotirani tekşiriş.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -28101,7 +28120,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘mdsced’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘mdsched’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -31647,7 +31666,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘carmap’ natijasi ocildi: Maxsus belgilar (Таблица символов).",
+        "afterState": "‘charmap’ natijasi ocildi: Maxsus belgilar (Таблица символов).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -31708,7 +31727,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘carmap’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘charmap’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34159,7 +34178,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34265,7 +34284,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34371,7 +34390,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34477,7 +34496,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34583,7 +34602,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34689,7 +34708,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34795,7 +34814,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -34901,7 +34920,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -35007,7 +35026,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -35476,7 +35495,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘powerşell’ natijasi ocildi: Windows PowerShell (zamonaviy buyruqlar oynasi).",
+        "afterState": "‘powershell’ natijasi ocildi: Windows PowerShell (zamonaviy buyruqlar oynasi).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -35537,7 +35556,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘powerşell’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘powershell’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -35900,7 +35919,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘crome’ natijasi ocildi: Google Chrome brauzeri (örnatilgan bölsa).",
+        "afterState": "‘chrome’ natijasi ocildi: Google Chrome brauzeri (örnatilgan bölsa).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -35961,7 +35980,7 @@
       "sourceUncertainty": "Manbada Google Chrome örnatilgan bölişi şartligi qayd etilgan.",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘crome’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘chrome’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -36430,7 +36449,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /s /t 60’ natijasi ocildi: Kompyuterni 60 soniyadan keyin öcirişga taymer qöyadi (sinaş ucun qulay).",
+        "afterState": "‘shutdown /s /t 60’ natijasi ocildi: Kompyuterni 60 soniyadan keyin öcirişga taymer qöyadi (sinaş ucun qulay).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -36536,7 +36555,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /a’ natijasi ocildi: Qöyilgan öciriş taymerini darhol bekor qiladi.",
+        "afterState": "‘shutdown /a’ natijasi ocildi: Qöyilgan öciriş taymerini darhol bekor qiladi.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -36642,7 +36661,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /h’ natijasi ocildi: Cuqur uyqu (Гибернация / Hibernate): oynalarni diskka saqlab öciradi (gibernatsiya yoqiq bölsa işlaydi).",
+        "afterState": "‘shutdown /h’ natijasi ocildi: Cuqur uyqu (Гибернация / Hibernate): oynalarni diskka saqlab öciradi (gibernatsiya yoqiq bölsa işlaydi).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -36854,7 +36873,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /s /t 0’ natijasi ocildi: Kompyuterni darhol öciradi (Shut down). Saqlanmagan işlar yöqolişi mumkin.",
+        "afterState": "‘shutdown /s /t 0’ natijasi ocildi: Kompyuterni darhol öciradi (Shut down). Saqlanmagan işlar yöqolişi mumkin.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -36960,7 +36979,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /r /t 0’ natijasi ocildi: Kompyuterni darhol qayta yoqadi (Перезагрузка).",
+        "afterState": "‘shutdown /r /t 0’ natijasi ocildi: Kompyuterni darhol qayta yoqadi (Перезагрузка).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -37066,7 +37085,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /r /o /t 0’ natijasi ocildi: WinRE tiklaş muhitiga ötkazadi (undan Troubleshoot → UEFI orqali BIOS ga kiriladi).",
+        "afterState": "‘shutdown /r /o /t 0’ natijasi ocildi: WinRE tiklaş muhitiga ötkazadi (undan Troubleshoot → UEFI orqali BIOS ga kiriladi).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -37172,7 +37191,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /s /f /t 0’ natijasi ocildi: Ociq dasturlarni söramasdan majburan yopib, darhol öciradi.",
+        "afterState": "‘shutdown /s /f /t 0’ natijasi ocildi: Ociq dasturlarni söramasdan majburan yopib, darhol öciradi.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -37278,7 +37297,7 @@
       "sceneSpec": {
         "sceneType": "run",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘şutdown /r /f /t 0’ natijasi ocildi: Ociq dasturlarni söramasdan majburan yopib, darhol qayta yoqadi (Restart).",
+        "afterState": "‘shutdown /r /f /t 0’ natijasi ocildi: Ociq dasturlarni söramasdan majburan yopib, darhol qayta yoqadi (Restart).",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -37384,7 +37403,7 @@
       "sceneSpec": {
         "sceneType": "winre",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘Şift + Restart → Safe Mode (4 / 5)’ natijasi ocildi: WinRE va Xavfsiz rejimga (Safe Mode) kiriş.",
+        "afterState": "‘Shift + Restart → Safe Mode (4 / 5)’ natijasi ocildi: WinRE va Xavfsiz rejimga (Safe Mode) kiriş.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -37484,7 +37503,7 @@
           "sceneSpec": {
             "sceneType": "winre",
             "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-            "afterState": "‘şutdown /r /o /t 0’ natijasi ocildi: Win + R orqali töğridan-töğri WinRE tiklaş muhitiga qayta yuklaş.",
+            "afterState": "‘shutdown /r /o /t 0’ natijasi ocildi: Win + R orqali töğridan-töğri WinRE tiklaş muhitiga qayta yuklaş.",
             "steps": [
               {
                 "caption": "Win + R tugmalarini bosing.",
@@ -37547,7 +37566,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘Şift + Restart → Safe Mode (4 / 5)’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘Shift + Restart → Safe Mode (4 / 5)’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -38334,7 +38353,7 @@
       "sceneSpec": {
         "sceneType": "controlpanel",
         "beforeState": "Iş stoli ociq; kerakli tizim oynasi hali ocilmagan.",
-        "afterState": "‘control /name Microsoft.NetworkAndŞaringCenter’ natijasi ocildi: Tarmoq markazini (Центр управления сетями) ocadi.",
+        "afterState": "‘control /name Microsoft.NetworkAndSharingCenter’ natijasi ocildi: Tarmoq markazini (Центр управления сетями) ocadi.",
         "steps": [
           {
             "caption": "Win + R tugmalarini bosing.",
@@ -38348,7 +38367,7 @@
             "transition": "open-run"
           },
           {
-            "caption": "Buyruqni yozing: control /name Microsoft.NetworkAndŞaringCenter",
+            "caption": "Buyruqni yozing: control /name Microsoft.NetworkAndSharingCenter",
             "slowDetail": "Qöştirnoqsiz, imlo xatosiz kiriting. Agar (Admin) kerak bölsa, Enter örniga Ctrl + Shift + Enter bosing.",
             "pointerTarget": "run-input",
             "keys": [],
@@ -38395,7 +38414,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Win + R ni bosing, ‘control /name Microsoft.NetworkAndŞaringCenter’ deb qöştirnoqsiz yozing va Enter bosing.",
+        "text": "Win + R ni bosing, ‘control /name Microsoft.NetworkAndSharingCenter’ deb qöştirnoqsiz yozing va Enter bosing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -38407,7 +38426,7 @@
           "control folders"
         ],
         "answerIndex": 2,
-        "explanation": "Töğri javob: control /name Microsoft.NetworkAndŞaringCenter. Tarmoq markazini (Центр управления сетями) ocadi"
+        "explanation": "Töğri javob: control /name Microsoft.NetworkAndSharingCenter. Tarmoq markazini (Центр управления сетями) ocadi"
       },
       "locations": [
         "#/book/16",
@@ -39031,7 +39050,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "‘şell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
+        "text": "‘shell:’ dan keyin tizim papkasi nomi yoziladi — uzoq manzil qidirmay darhol ociladi.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -43678,7 +43697,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan show profiles’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan show profiles’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -43784,7 +43803,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan show profile name=\"WiFiNomi\" key=clear’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan show profile name=\"WiFiNomi\" key=clear’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -43890,7 +43909,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan show interfaces’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan show interfaces’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -43996,7 +44015,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan show networks’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan show networks’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44102,7 +44121,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan connect name=\"WiFiNomi\"’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan connect name=\"WiFiNomi\"’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44208,7 +44227,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan disconnect’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan disconnect’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44314,7 +44333,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş advfirewall show allprofiles’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh advfirewall show allprofiles’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44420,7 +44439,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş advfirewall set allprofiles state off’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh advfirewall set allprofiles state off’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44526,7 +44545,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş advfirewall set allprofiles state on’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh advfirewall set allprofiles state on’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44632,7 +44651,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş interface show interface’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh interface show interface’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44738,7 +44757,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş winsock reset’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh winsock reset’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44844,7 +44863,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş int ip reset’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh int ip reset’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -44950,7 +44969,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘ckdsk’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘chkdsk’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -45056,7 +45075,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘ckdsk C: /f’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘chkdsk C: /f’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -45162,7 +45181,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘ckdsk C: /r’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘chkdsk C: /r’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -49720,7 +49739,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘net şare’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘net share’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -56501,7 +56520,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "CMD oynasida ‘netş wlan show profiles > \"%userprofile%\\wifi.txt\"’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
+        "text": "CMD oynasida ‘netsh wlan show profiles > \"%userprofile%\\wifi.txt\"’ buyruğini eslaş ucun uning asosiy qismini vazifasi bilan boğlang; yordam ucun /? qöşing.",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -62073,7 +62092,7 @@
             "transition": "open-term"
           },
           {
-            "caption": "Buyruqni kiriting: winget install -e --id Google.Crome",
+            "caption": "Buyruqni kiriting: winget install -e --id Google.Chrome",
             "slowDetail": "Harflarni ketma-ket tekşirib yozing; böş joylar va / yoki - belgilarini adaştirmang.",
             "pointerTarget": "terminal-input",
             "keys": [],
@@ -62132,7 +62151,7 @@
           "winget export -o D:\\apps.json"
         ],
         "answerIndex": 0,
-        "explanation": "Töğri javob: winget install -e --id Google.Crome. Google Chrome ni rasmiy manbadan aniq ID orqali tez örnatadi"
+        "explanation": "Töğri javob: winget install -e --id Google.Chrome. Google Chrome ni rasmiy manbadan aniq ID orqali tez örnatadi"
       },
       "locations": [
         "#/book/29",
@@ -62605,7 +62624,7 @@
             "transition": "open-term"
           },
           {
-            "caption": "Buyruqni kiriting: \"Google.Crome\",\"7zip.7zip\",\"VideoLAN.VLC\",\"Microsoft.Visual…",
+            "caption": "Buyruqni kiriting: \"Google.Chrome\",\"7zip.7zip\",\"VideoLAN.VLC\",\"Microsoft.Visual…",
             "slowDetail": "Harflarni ketma-ket tekşirib yozing; böş joylar va / yoki - belgilarini adaştirmang.",
             "pointerTarget": "terminal-input",
             "keys": [],
@@ -62664,7 +62683,7 @@
           "@echo off\ncolor 0a\n:a\necho %random%%random%%random%%random%\ngoto a"
         ],
         "answerIndex": 0,
-        "explanation": "Töğri javob: \"Google.Crome\",\"7zip.7zip\",\"VideoLAN.VLC\",\"Microsoft.VisualStudioCode\",\"Git.Git\",\"Notepad++.Notepad++\" | ForEach-Object { winget install -e --id $_ --silent --accept-package-agreements --accept-source-agreements }. Öquv markazi ucun 6 ta dasturni winget orqali avtomatik örnatadi. Paket ID larini oldin winget search bilan tekşiring."
+        "explanation": "Töğri javob: \"Google.Chrome\",\"7zip.7zip\",\"VideoLAN.VLC\",\"Microsoft.VisualStudioCode\",\"Git.Git\",\"Notepad++.Notepad++\" | ForEach-Object { winget install -e --id $_ --silent --accept-package-agreements --accept-source-agreements }. Öquv markazi ucun 6 ta dasturni winget orqali avtomatik örnatadi. Paket ID larini oldin winget search bilan tekşiring."
       },
       "locations": [
         "#/book/29",
@@ -63906,7 +63925,7 @@
             "transition": "open-term"
           },
           {
-            "caption": "Buyruqni kiriting: Add-Type -AssemblyName System.Speec\n(New-Object System.Spee…",
+            "caption": "Buyruqni kiriting: Add-Type -AssemblyName System.Speech\n(New-Object System.Spee…",
             "slowDetail": "Harflarni ketma-ket tekşirib yozing; böş joylar va / yoki - belgilarini adaştirmang.",
             "pointerTarget": "terminal-input",
             "keys": [],
@@ -63965,7 +63984,7 @@
           "@echo off\ncolor 0a\n:a\necho %random%%random%%random%%random%\ngoto a"
         ],
         "answerIndex": 1,
-        "explanation": "Töğri javob: Add-Type -AssemblyName System.Speec\n(New-Object System.Speec.Synthesis.SpeecSynthesizer).Speak(\"Salom, men Windows ustasiman\"). Windows PowerShell 5.1 da işlaydi; inglizca talaffuzda öqiydi."
+        "explanation": "Töğri javob: Add-Type -AssemblyName System.Speech\n(New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak(\"Salom, men Windows ustasiman\"). Windows PowerShell 5.1 da işlaydi; inglizca talaffuzda öqiydi."
       },
       "locations": [
         "#/book/30",
@@ -64034,7 +64053,7 @@
           },
           {
             "caption": "Endi bosing: W.",
-            "slowDetail": "‘Ctrl + Shift + T / Ctrl + Şift’ uşlab turilgan holda ‘W’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift + T / Ctrl + Shift’ uşlab turilgan holda ‘W’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -64104,7 +64123,7 @@
               },
               {
                 "caption": "Endi bosing: T.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -64173,7 +64192,7 @@
               },
               {
                 "caption": "Endi bosing: W.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘W’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘W’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -64291,7 +64310,7 @@
           },
           {
             "caption": "Endi bosing: PLUS / -.",
-            "slowDetail": "‘Alt + Şift’ uşlab turilgan holda ‘PLUS / -’ ni bir marta bosing.",
+            "slowDetail": "‘Alt + Shift’ uşlab turilgan holda ‘PLUS / -’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Alt",
@@ -64359,7 +64378,7 @@
               },
               {
                 "caption": "Endi bosing: =.",
-                "slowDetail": "‘Alt + Şift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
+                "slowDetail": "‘Alt + Shift’ uşlab turilgan holda ‘=’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Alt",
@@ -64428,7 +64447,7 @@
               },
               {
                 "caption": "Endi bosing: -.",
-                "slowDetail": "‘Alt + Şift’ uşlab turilgan holda ‘-’ ni bir marta bosing.",
+                "slowDetail": "‘Alt + Shift’ uşlab turilgan holda ‘-’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Alt",
@@ -64497,7 +64516,7 @@
               },
               {
                 "caption": "Endi bosing: D.",
-                "slowDetail": "‘Alt + Şift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
+                "slowDetail": "‘Alt + Shift’ uşlab turilgan holda ‘D’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Alt",
@@ -64726,7 +64745,7 @@
           },
           {
             "caption": "Endi bosing: C.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘C’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -64936,7 +64955,7 @@
           },
           "sceneSpec": {
             "sceneType": "powershell",
-            "beforeState": "‘PowerŞell (Win + X → Terminal)’ ociq — amal hali bajarilmagan.",
+            "beforeState": "‘PowerShell (Win + X → Terminal)’ ociq — amal hali bajarilmagan.",
             "afterState": "Uzun PowerShell buyruq yoki fayl nomining boşini yozib Tab bosing.",
             "steps": [
               {
@@ -72170,7 +72189,7 @@
           },
           {
             "caption": "Endi bosing: Esc.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Esc’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Esc’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -72284,7 +72303,7 @@
           },
           {
             "caption": "Endi bosing: S.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘S’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -72324,7 +72343,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Nega şu tugmalar?",
-        "text": "‘S’ harfi kitobda körsatilgan ‘Screenşot’ sözi bilan boğliq — şunday eslab qoliş oson!",
+        "text": "‘S’ harfi kitobda körsatilgan ‘Screenshot’ sözi bilan boğliq — şunday eslab qoliş oson!",
         "hasConfirmedLetter": true
       },
       "quiz": {
@@ -72883,7 +72902,7 @@
               },
               {
                 "caption": "Endi bosing: Shift.",
-                "slowDetail": "‘Alt’ uşlab turilgan holda ‘Şift’ ni bir marta bosing.",
+                "slowDetail": "‘Alt’ uşlab turilgan holda ‘Shift’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Alt",
@@ -72948,7 +72967,7 @@
               },
               {
                 "caption": "Endi bosing: Shift.",
-                "slowDetail": "‘Ctrl’ uşlab turilgan holda ‘Şift’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl’ uşlab turilgan holda ‘Shift’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -73128,7 +73147,7 @@
           },
           {
             "caption": "Endi bosing: Enter.",
-            "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘Enter’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘Enter’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -73357,7 +73376,7 @@
           },
           {
             "caption": "Endi bosing: F3.",
-            "slowDetail": "‘Ctrl + Shift + V va Şift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + Shift + V va Shift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -73426,7 +73445,7 @@
               },
               {
                 "caption": "Endi bosing: V.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘V’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘V’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -73492,7 +73511,7 @@
               },
               {
                 "caption": "Endi bosing: F3.",
-                "slowDetail": "‘Şift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
+                "slowDetail": "‘Shift’ uşlab turilgan holda ‘F3’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Shift",
@@ -74126,7 +74145,7 @@
           },
           {
             "caption": "Endi bosing: T.",
-            "slowDetail": "‘Ctrl + T / Ctrl + W / Ctrl + Şift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
+            "slowDetail": "‘Ctrl + T / Ctrl + W / Ctrl + Shift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Ctrl",
@@ -74326,7 +74345,7 @@
               },
               {
                 "caption": "Endi bosing: T.",
-                "slowDetail": "‘Ctrl + Şift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
+                "slowDetail": "‘Ctrl + Shift’ uşlab turilgan holda ‘T’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Ctrl",
@@ -74442,7 +74461,7 @@
           },
           {
             "caption": "Endi bosing: Left / Right.",
-            "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Left / Right’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -74510,7 +74529,7 @@
               },
               {
                 "caption": "Endi bosing: Left.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Left’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -74579,7 +74598,7 @@
               },
               {
                 "caption": "Endi bosing: Right.",
-                "slowDetail": "‘Win + Şift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
+                "slowDetail": "‘Win + Shift’ uşlab turilgan holda ‘Right’ ni bir marta bosing.",
                 "pointerTarget": "kbd-tap",
                 "keys": [
                   "Win",
@@ -74698,7 +74717,7 @@
           },
           {
             "caption": "Endi bosing: B.",
-            "slowDetail": "‘Win + Ctrl + Şift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
+            "slowDetail": "‘Win + Ctrl + Shift’ uşlab turilgan holda ‘B’ ni bir marta bosing.",
             "pointerTarget": "kbd-tap",
             "keys": [
               "Win",
@@ -74784,7 +74803,7 @@
       },
       "sceneSpec": {
         "sceneType": "cmd",
-        "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
         "afterState": "CMD da ↑ eski buyruqni qaytaradi, klassik konsolda F7 tarixni ocadi; Ctrl+C joriy buyruqni töxtatadi.",
         "steps": [
           {
@@ -74845,7 +74864,7 @@
           },
           "sceneSpec": {
             "sceneType": "cmd",
-            "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+            "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
             "afterState": "CMD da oldingi buyruqni qaytaradi.",
             "steps": [
               {
@@ -74896,7 +74915,7 @@
           },
           "sceneSpec": {
             "sceneType": "cmd",
-            "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+            "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
             "afterState": "Klassik konsolda buyruqlar tarixini ocadi.",
             "steps": [
               {
@@ -74950,7 +74969,7 @@
           },
           "sceneSpec": {
             "sceneType": "cmd",
-            "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+            "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
             "afterState": "Joriy buyruqni darhol to’xtatadi.",
             "steps": [
               {
@@ -75059,7 +75078,7 @@
       },
       "sceneSpec": {
         "sceneType": "cmd",
-        "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
         "afterState": "Noutbuk batareyasi hisoboti (/output bilan manzil bering) va kompyuter xatoliklari tarixini köriş.",
         "steps": [
           {
@@ -75271,7 +75290,7 @@
       },
       "sceneSpec": {
         "sceneType": "cmd",
-        "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
         "afterState": "Windows tizim xatolarini tuzatiş (Admin).",
         "steps": [
           {
@@ -75483,7 +75502,7 @@
       },
       "sceneSpec": {
         "sceneType": "cmd",
-        "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
         "afterState": "Saqlangan Wi-Fi parolini köriş; WiFiNomi örniga netsh wlan show profiles da köringan öz tarmoq profilingiz nomini yozing (Ehtiyot: maxfiy ma’lumot).",
         "steps": [
           {
@@ -75524,7 +75543,7 @@
       "sourceUncertainty": "",
       "hint": {
         "question": "Buni qanday eslab qolaman?",
-        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘netş wlan show profile name=\"WiFiNomi\" key=clear’ → Saqlangan Wi-Fi parolini köriş; WiFiNomi örniga netsh wlan show profiles da köringan öz tarmoq profilingiz nomini yozing (Ehtiyot: maxfiy ma’lumot).",
+        "text": "Vazifasi bilan birga 2 marta ovoz ciqarib takrorlang: ‘netsh wlan show profile name=\"WiFiNomi\" key=clear’ → Saqlangan Wi-Fi parolini köriş; WiFiNomi örniga netsh wlan show profiles da köringan öz tarmoq profilingiz nomini yozing (Ehtiyot: maxfiy ma’lumot).",
         "hasConfirmedLetter": false
       },
       "quiz": {
@@ -75569,7 +75588,7 @@
       },
       "sceneSpec": {
         "sceneType": "powershell",
-        "beforeState": "‘PowerŞell / Terminal’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘PowerShell / Terminal’ ociq — amal hali bajarilmagan.",
         "afterState": "SSD/HDD holati va disklardagi böş joyni tez tekşiriş.",
         "steps": [
           {
@@ -75780,7 +75799,7 @@
       },
       "sceneSpec": {
         "sceneType": "cmd",
-        "beforeState": "‘CMD / PowerŞell’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘CMD / PowerShell’ ociq — amal hali bajarilmagan.",
         "afterState": "Qotib qolgan barca dasturlarni bittada yopiş (Ehtiyot: saqlanmagan iş yöqolişi mumkin).",
         "steps": [
           {
@@ -75866,7 +75885,7 @@
       },
       "sceneSpec": {
         "sceneType": "powershell",
-        "beforeState": "‘PowerŞell / Terminal’ ociq — amal hali bajarilmagan.",
+        "beforeState": "‘PowerShell / Terminal’ ociq — amal hali bajarilmagan.",
         "afterState": "winget tanigan, yangilanişi bor paketlarni yangilaşga urinadi.",
         "steps": [
           {
@@ -76077,7 +76096,7 @@
               "cells": [
                 "(Admin) / [W11]",
                 "Huquq / Versiya",
-                "(Admin) — Ctrl+Şift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10."
+                "(Admin) — Ctrl+Shift+Enter bilan ocing; [W11] — faqat Windows 11 (qavsda kerakli yiğma); [W10] — Windows 10."
               ],
               "safety": "info"
             }
@@ -76111,6 +76130,22 @@
           "rawText": "Umumiy xavfsizlik qoidasi\nQöllanmadagi buyruqlarni faqat özingizning kompyuteringizda yoki öqituvçi ruxsati bilan işlating. Boşqa şaxsning kompyuteri, Wi-Fi paroli yoki hisobiga ruxsatsiz kirişga urinmang. Sariq va qizil buyruqlardan oldin muhim fayllarni zaxiralang va Tiklaş nuqtasini yarating.",
           "fill": "FDECEA",
           "leftBorder": "C62828"
+        },
+        {
+          "kind": "qr_box",
+          "chapter": 0,
+          "page": 2,
+          "boxId": "BOX-QR-01",
+          "boxType": "qr",
+          "title": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+          "lines": [
+            "Interaktiv simulyatsiya, testlar va online kitob (QR kod)",
+            "QR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya ociladi, testlar yecib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.",
+            "https://azizbekce.github.io/MasterOfWindows/"
+          ],
+          "url": "https://azizbekce.github.io/MasterOfWindows/",
+          "image": "assets/img/book-qr.png",
+          "rawText": "Interaktiv simulyatsiya, testlar va online kitob (QR kod)\nQR kodni skanerlang — animatsiya bilan tuşuntirilgan simulyatsiya oçiladi, testlar yeçib bilimingizni sinaysiz hamda kitobning online versiyasini ham olişingiz mumkin.\nhttps://azizbekce.github.io/MasterOfWindows/"
         }
       ]
     },
@@ -76625,7 +76660,7 @@
           "lines": [
             "Eng foydalilari — Asosiy",
             "Win + E va Win + D — Avval Fayllar oynasini ociş (Win+E), söng oynalarni yaşirib Iş stoliga ötiş (Win+D)",
-            "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Şift+S) va uni Clipboard tarixida köriş (Win+V)",
+            "Win + Shift + S va Win + V — Ekrandan skrinşot oliş (Win+Shift+S) va uni Clipboard tarixida köriş (Win+V)",
             "Win + L — Ekranni darhol qulflaş yoki hisobni almaştiriş",
             "Win + X — Start tugmasining maxfiy tezkor tizim menyusi",
             "Alt + Shift / Ctrl + Shift / Win + Space — Klaviatura yozuv tilini almaştiriş",
@@ -76646,13 +76681,13 @@
           "kind": "subheading",
           "chapter": 1,
           "page": 5,
-          "title": "Windows 11'ga xos kombinatsiyalar",
+          "title": "Windows 11’ga xos kombinatsiyalar",
           "sourceOriginal": "Windows 11'ga xos kombinatsiyalar"
         },
         {
           "kind": "data_table",
           "chapter": 1,
-          "subsection": "Windows 11'ga xos kombinatsiyalar",
+          "subsection": "Windows 11’ga xos kombinatsiyalar",
           "page": 5,
           "tableType": "shortcut",
           "headers": [
@@ -77336,7 +77371,7 @@
                 "7",
                 "Ctrl + Shift + V",
                 "Toza holda joylaş (Paste Plain)",
-                "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Şift+C dan söng format qöllaydi)."
+                "Brauzer, Docs va yangi Word da matnni toza joylaydi (eski Word: Alt,H,V,T; Word da Ctrl+Shift+C dan söng format qöllaydi)."
               ],
               "safety": "safe",
               "page": 7
@@ -77637,7 +77672,7 @@
                 "14",
                 "Ctrl + Shift + C",
                 "Uslubni nusxalaş (Word: Format Painter)",
-                "Word da matn formatini nusxalaydi (keyin Ctrl+Şift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
+                "Word da matn formatini nusxalaydi (keyin Ctrl+Shift+V format qöllaydi; oddiy nusxada yangi Word da toza matn qöyadi). Explorer [W11] da fayl manzilini nusxalaydi."
               ],
               "safety": "safe",
               "page": 8
@@ -78089,7 +78124,7 @@
                 "1",
                 "Win + Shift + S (yoki R)",
                 "Kerakli qismni rasm/video oliş",
-                "Ekrandan tanlangan joyni skrinşot qiladi; Win+Şift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
+                "Ekrandan tanlangan joyni skrinşot qiladi; Win+Shift+R [W11 22H2+] — Snipping Tool bilan videoga yozadi."
               ],
               "safety": "safe",
               "page": 10
@@ -78247,7 +78282,7 @@
               "cells": [
                 "7",
                 "Ctrl + D / Ctrl + Shift + D",
-                "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Şift+D — hamma ociq tabni)"
+                "Saytni Xatcöpga (Bookmarks) saqlaş (Ctrl+Shift+D — hamma ociq tabni)"
               ],
               "safety": "safe",
               "page": 10
@@ -78347,7 +78382,7 @@
               "cells": [
                 "17",
                 "Ctrl + Shift + J / Ctrl + U",
-                "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Şift+C) va HTML kodi (U)"
+                "Brauzer konsoli (Chrome/Edge: J; Firefox: K), element tanlaş (Ctrl+Shift+C) va HTML kodi (U)"
               ],
               "safety": "safe",
               "page": 10
@@ -78357,7 +78392,7 @@
               "cells": [
                 "18",
                 "Space / Shift + Space",
-                "Sahifani bir ekran pastga / yuqoriga (Şift+Space) suriş"
+                "Sahifani bir ekran pastga / yuqoriga (Shift+Space) suriş"
               ],
               "safety": "safe",
               "page": 10
@@ -78640,7 +78675,7 @@
           "lines": [
             "Touchpadni sozlaş va qulflaş",
             "Sozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va sicqonca ulanganda öcişini sozlang.",
-            "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Toucpad' drayveri bölsa işlaydi."
+            "Tez öciriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öciring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi."
           ],
           "rawText": "Touchpadni sozlaş va qulflaş\nSozlamalar: Win + I → Bluetooth & devices → Touchpad (Win10: Devices → Touchpad). Tezlik, jestlar va siçqonça ulanganda öçişini sozlang.\nTez öçiriş / yoqiş: Yozayotganda kaft tegib ketsa, Fn + F5/F6/F7/F9 (touchpad belgili tugma) bilan öçiring. Jestlar 'Precision Touchpad' drayveri bölsa işlaydi.",
           "fill": "EFF6FF",

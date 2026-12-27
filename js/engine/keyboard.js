@@ -212,9 +212,18 @@
             ${options.interactive ? '<span class="badge badge-neutral text-xs" title="Rusca / Özbekca / Inglizca klaviaturada ham e.code orqali işlaydi">⌨️ Jonli sinxron (RU/UZ/EN)</span>' : ""}
             ${options.interactive ? '<button type="button" class="btn btn-xs" data-role="clear-mods" style="margin-left:auto;">Tozalaş</button>' : ""}
           </div>
-          <div class="vkbd">${rowsHtml}</div>
+          <div class="vkbd-mobile-hint">↔ Telefon ekranida klaviaturani capga/öngga surib barca tugmalarni körişingiz mumkin</div>
+          <div class="vkbd-scroll"><div class="vkbd">${rowsHtml}</div></div>
         </div>
       `;
+
+      // On narrow mobile screens, smoothly center the primary target key inside .vkbd-scroll
+      const firstTargetBtn = container.querySelector(".vkey.target, .vkey.hold-target");
+      const scroller = container.querySelector(".vkbd-scroll");
+      if (firstTargetBtn && scroller && scroller.scrollWidth > scroller.clientWidth + 12) {
+        const targetCenter = firstTargetBtn.offsetLeft - (scroller.clientWidth / 2) + (firstTargetBtn.offsetWidth / 2);
+        scroller.scrollLeft = Math.max(0, targetCenter);
+      }
 
       const readout = container.querySelector('[data-role="combo-readout"]');
       const clearBtn = container.querySelector('[data-role="clear-mods"]');

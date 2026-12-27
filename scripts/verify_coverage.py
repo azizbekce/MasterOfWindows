@@ -43,7 +43,7 @@ def count_docx_sources():
     for child in doc.element.body.iterchildren():
         if isinstance(child, CT_Tbl):
             t = Table(child, doc)
-            if len(t.rows) == 1 and len(t.columns) == 1:
+            if len(t.rows) == 1 and len(t.columns) in (1, 2):
                 boxes += 1
             elif len(t.columns) >= 3:
                 hdr = t.rows[0].cells[0].text.strip()
@@ -199,6 +199,7 @@ def main():
         "assets/pdf/Windows_Ustasi_Chop_Etish.pdf",
         "assets/img/cover.png",
         "assets/img/back-cover.png",
+        "assets/img/book-qr.png",
         "assets/img/logo-mehnatkash.png",
         "assets/img/logo-mehnatkash-horizontal.png",
         "assets/img/logo-mehnatkash-wordmark.png",

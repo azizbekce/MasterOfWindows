@@ -60,7 +60,7 @@
         <div class="card">
           <div class="flex justify-between items-center mb-3">
             <span class="badge badge-info">${idx + 1} / ${pool.length}</span>
-            <span class="badge-id">${it.id}</span>
+            <span class="badge badge-neutral">${it.page}-bet</span>
             ${WU.safetyBadge(it.safety)}
           </div>
           <div class="flashcard" data-role="fc">
@@ -290,7 +290,7 @@
       <div class="grid grid-2">
         ${due.map((it) => `
           <div class="card">
-            <div class="flex justify-between items-center mb-2"><span class="badge-id">${it.id}</span>${WU.ENGINE.srs.statusLabel(WU.ENGINE.srs.get(it.id).status)}</div>
+            <div class="flex justify-between items-center mb-2"><span class="badge badge-neutral">${it.page}-bet</span>${WU.ENGINE.srs.statusLabel(WU.ENGINE.srs.get(it.id).status)}</div>
             <div class="book-cmd">${WU.esc(it.command)}</div>
             <div class="text-sm text-muted mt-1">${WU.esc(it.purposeSimple)}</div>
             <div class="flex gap-2 mt-2">
@@ -320,7 +320,11 @@
                 <span class="text-sm"><strong>${t.step}-topşiriq:</strong> ${WU.esc(t.prompt)}</span>
               </label>
               <div class="flex flex-wrap gap-2 mt-2" style="padding-left:30px;">
-                ${t.linkedIds.map((lid) => `<a href="#/lab/${lid}?mode=practice" class="btn btn-xs btn-accent">${lid} da bajariş →</a>`).join("")}
+                ${t.linkedIds.map((lid) => {
+                  const lit = WU.getItemById(lid);
+                  const lbl = lit ? (lit.command.length > 28 ? lit.command.slice(0, 26) + "…" : lit.command) : "Simulyatsiya";
+                  return `<a href="#/lab/${lid}?mode=practice" class="btn btn-xs btn-accent">▶ ${WU.esc(lbl)} — bajariş →</a>`;
+                }).join("")}
               </div>
             </div>`;
         }).join("")}

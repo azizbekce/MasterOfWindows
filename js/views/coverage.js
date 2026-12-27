@@ -25,7 +25,7 @@
           <div class="flex justify-between items-center flex-wrap gap-2 mb-3">
             <div>
               <h1 style="margin:0;font-size:1.55rem;">Qamrov röyxati — ${s.coveragePercent}% tekşiruv</h1>
-              <div class="text-sm text-muted">Manba kitobdagi har bir alohida bandga ID berilgan va platformadagi joyi qayd etilgan.</div>
+              <div class="text-sm text-muted">Manba kitobdagi har bir alohida band va uning platformadagi joyi töliq qayd etilgan.</div>
             </div>
             <a href="docs/QAMROV_ROYXATI.md" target="_blank" class="btn btn-sm">📄 Markdown hisobot</a>
           </div>
@@ -39,7 +39,7 @@
 
           <div class="card mb-3">
             <div class="flex flex-wrap gap-2 items-center">
-              <input type="text" data-role="cov-q" value="${WU.esc(q)}" placeholder="ID, buyruq yoki tur qidiring…" style="flex:1;min-width:200px;min-height:40px;border:1px solid var(--border);border-radius:8px;padding:0 12px;background:var(--surface-alt);color:var(--text);" />
+              <input type="text" data-role="cov-q" value="${WU.esc(q)}" placeholder="Buyruq, mavzu yoki tur qidiring…" style="flex:1;min-width:200px;min-height:40px;border:1px solid var(--border);border-radius:8px;padding:0 12px;background:var(--surface-alt);color:var(--text);" />
               <select class="ctrl-select" data-role="cov-ch">
                 <option value="0" ${chFilter === 0 ? "selected" : ""}>Barca boblar</option>
                 ${[1,2,3,4,5,6].map((n) => `<option value="${n}" ${chFilter === n ? "selected" : ""}>${n}-bölim</option>`).join("")}
@@ -57,11 +57,11 @@
           <div class="card" style="padding:0;overflow:hidden;">
             <div class="book-table-wrap" style="margin:0;border:0;max-height:62vh;overflow-y:auto;">
               <table class="book-table">
-                <thead><tr><th>ID</th><th>Tur</th><th>Bob</th><th>Bet</th><th>Nom / Buyruq</th><th>Xavfsizlik</th><th>Joyi</th></tr></thead>
+                <thead><tr><th>#</th><th>Tur</th><th>Bob</th><th>Bet</th><th>Nom / Buyruq</th><th>Xavfsizlik</th><th>Joyi</th></tr></thead>
                 <tbody>
-                  ${rows.map((r) => `
+                  ${rows.map((r, idx) => `
                     <tr class="row-${r.safety}">
-                      <td><span class="badge-id">${r.id}</span></td>
+                      <td class="col-num">${idx + 1}</td>
                       <td class="text-xs">${WU.esc(r.kind)}</td>
                       <td class="col-num">${r.chapter}</td>
                       <td class="col-num"><a href="#/book/${r.page}">${r.page}</a></td>

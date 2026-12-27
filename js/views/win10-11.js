@@ -27,7 +27,6 @@
               <div class="flex justify-between items-center gap-2 mb-2 flex-wrap">
                 <span class="badge badge-info">${WU.esc(it.versionInfo.badge)}</span>
                 <div class="flex gap-2">
-                  <span class="badge-id">${it.id}</span>
                   <a href="#/book/${it.page}" class="badge badge-neutral">${it.page}-bet</a>
                 </div>
               </div>

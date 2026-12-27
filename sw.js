@@ -1,5 +1,5 @@
 /* Windows Ustasi — Offline-first Service Worker */
-const CACHE_NAME = "windows-ustasi-v8";
+const CACHE_NAME = "windows-ustasi-v9";
 const CORE_ASSETS = [
   "./",
   "./index.html",

@@ -216,7 +216,6 @@
         <div class="flex justify-between items-center flex-wrap gap-2 mb-3 no-print">
           <div class="flex items-center gap-2 flex-wrap">
             <a href="#/book/${item.page}" class="btn btn-sm">${WU.icon("back")} Kitob (${item.page}-bet)</a>
-            <span class="badge-id">${item.id}</span>
             ${WU.safetyBadge(item.safety)}
             ${WU.ENGINE.srs.statusLabel(srsSt.status)}
           </div>

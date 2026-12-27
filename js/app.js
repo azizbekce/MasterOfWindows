@@ -100,7 +100,6 @@
             <div class="search-result-sub">${WU.esc(it.purposeSimple)}</div>
           </div>
           <div class="flex items-center gap-2" style="flex-shrink:0;">
-            <span class="badge-id">${it.id}</span>
             <span class="badge badge-neutral">${it.page}-bet</span>
           </div>
         </a>

@@ -16,8 +16,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 BASE = "http://localhost:8080/"
 SCRATCH = Path(r"C:\Users\azizb\.gemini\antigravity\brain\08ebba01-b689-49fa-9784-fc8c62df7dba\scratch")
-PROFILE = SCRATCH / "edge_qa_v8"
-SHOTS = SCRATCH / "screenshots_v8"
+PROFILE = SCRATCH / "edge_qa_v9"
+SHOTS = SCRATCH / "screenshots_v9"
 PROFILE.mkdir(parents=True, exist_ok=True)
 SHOTS.mkdir(parents=True, exist_ok=True)
 
@@ -44,9 +44,11 @@ ROUTES_TO_ASSERT = [
     ("#/lab/CH5-SCN-01?mode=practice", ["Şu qadamni sinaş", "ipconfig"]),
     ("#/lab/CH6-TOP-20?mode=practice", ["winget upgrade --all", "term-sandbox"]),
     ("#/practice", ["Kartockalar", "Moslaştiriş", "Tartibga soliş"]),
+    ("#/practice?tab=exercises", ["topşiriq:", "bajariş"]),
     ("#/troubleshooting", ["18 ta real ssenariy", "Oylik profilaktika", "checklisti"]),
     ("#/win10-11", ["Windows 10 / 11", "ESU"]),
     ("#/worksheets?ch=kbd", ["Klaviatura maşq varaqasi"]),
+    ("#/worksheets?ch=1", ["1-bölim iş varaqasi", "Buyruq / Kombinatsiya"]),
     ("#/pdf", ["Raqamli PDF yuklab oliş", "Cop etiş PDF"]),
     ("#/coverage", ["Qamrov röyxati", "577"]),
     ("#/progress", ["Özlaştiriş holati", "TUŞUNILDI"]),
@@ -107,6 +109,8 @@ def main():
     for route, markers in ROUTES_TO_ASSERT:
         dom = dump_dom(BASE + route)
         missing = [m for m in markers if m not in dom]
+        if 'class="badge-id"' in dom:
+            missing.append("FORBIDDEN_VISIBLE_BADGE_ID")
         if "Yuklanmoqda…" in dom and len(dom) < 12000:
             missing.append("APP_STUCK_LOADING")
         if missing:

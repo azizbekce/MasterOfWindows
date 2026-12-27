@@ -113,7 +113,6 @@
       const trs = blk.rows.map((r) => {
         const it = WU.getItemById(r.itemId);
         const badges = it ? [
-          `<span class="badge-id">${it.id}</span>`,
           it.safety.level !== "safe" ? WU.safetyBadge(it.safety) : "",
           it.safety.requiresAdmin ? '<span class="badge badge-info">Admin</span>' : "",
           it.versionInfo.windows !== "both" || it.versionInfo.diffNote ? `<span class="badge badge-neutral">${WU.esc(it.versionInfo.badge)}</span>` : "",
@@ -124,7 +123,7 @@
           if (ci === 1) {
             return `<td>
               <div class="book-cmd">${WU.esc(c)}</div>
-              <div class="flex flex-wrap gap-2 mt-2">${badges}</div>
+              ${badges ? `<div class="flex flex-wrap gap-2 mt-2">${badges}</div>` : ""}
               ${renderItemActions(r.itemId)}
             </td>`;
           }
@@ -152,7 +151,6 @@
           <div class="flex items-center gap-2 flex-wrap">
             <span class="order-num">${blk.num}</span>
             <span class="book-cmd">${WU.esc(blk.command)}</span>
-            <span class="badge-id">${blk.itemId}</span>
             ${WU.safetyBadge(blk.safetyLevel)}
           </div>
           <div class="text-sm text-muted mt-2">${WU.esc(blk.explanation)}</div>

@@ -30,7 +30,6 @@
               <div class="flex justify-between items-center gap-2 mb-2">
                 <span class="badge badge-info">#${s.num} • ${s.page}-bet</span>
                 <div class="flex gap-2">
-                  <span class="badge-id">${s.id}</span>
                   ${s.safety.requiresAdmin ? '<span class="badge badge-caution">Admin</span>' : ""}
                   ${s.safety.sensitiveSecret ? '<span class="badge badge-caution">🔒 Himoyalangan</span>' : ""}
                 </div>
@@ -52,7 +51,7 @@
         <div class="grid grid-2 mb-4">
           ${habits.map((h) => `
             <div class="card" style="background:var(--safe-bg);border-color:var(--safe-border);">
-              <div class="flex justify-between items-center mb-1"><strong style="color:var(--safe-fg);">${h.num}. ${WU.esc(h.command)}</strong><span class="badge-id">${h.id}</span></div>
+              <div class="flex justify-between items-center mb-1"><strong style="color:var(--safe-fg);">${h.num}. ${WU.esc(h.command)}</strong></div>
               <div class="text-sm">${WU.esc(h.explanation)}</div>
             </div>
           `).join("")}
@@ -66,7 +65,7 @@
               <label style="display:flex;gap:12px;align-items:flex-start;padding:10px;border-bottom:1px solid var(--border);cursor:pointer;">
                 <input type="checkbox" data-chk="${c.id}" ${on ? "checked" : ""} style="width:20px;height:20px;margin-top:2px;" />
                 <div>
-                  <div class="fw-bold">${WU.esc(c.command)} <span class="badge-id">${c.id}</span></div>
+                  <div class="fw-bold">${WU.esc(c.command)}</div>
                   <div class="text-sm text-muted">${WU.esc(c.explanation)}</div>
                 </div>
               </label>`;

@@ -70,9 +70,9 @@
             <h3 class="mt-3">Asosiy röyxat (${chItems.length} ta band — qoğozda takrorlaş ucun)</h3>
             <div class="book-table-wrap">
               <table class="book-table">
-                <thead><tr><th>☐</th><th>ID</th><th>Buyruq / Kombinatsiya</th><th>Vazifasi</th></tr></thead>
+                <thead><tr><th>☐</th><th>#</th><th>Buyruq / Kombinatsiya</th><th>Vazifasi</th><th>Bet</th></tr></thead>
                 <tbody>
-                  ${chItems.slice(0, 60).map((it) => `<tr><td>☐</td><td class="text-xs">${it.id}</td><td class="book-cmd">${WU.esc(it.command)}</td><td class="text-sm">${WU.esc(it.purposeSimple)}</td></tr>`).join("")}
+                  ${chItems.slice(0, 60).map((it, idx) => `<tr><td>☐</td><td class="col-num">${idx + 1}</td><td class="book-cmd">${WU.esc(it.command)}</td><td class="text-sm">${WU.esc(it.purposeSimple)}</td><td class="col-num">${it.page}</td></tr>`).join("")}
                 </tbody>
               </table>
             </div>

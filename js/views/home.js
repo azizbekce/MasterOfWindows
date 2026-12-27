@@ -89,7 +89,7 @@
           </a>
           <a href="#/coverage" class="card card-hover" style="color:var(--text);text-decoration:none;">
             <div class="fw-black mb-2">✅ Qamrov röyxati (100%)</div>
-            <div class="text-sm text-muted">Kitobdagi har bir bandning ID raqami va platformadagi joyini tekşiring.</div>
+            <div class="text-sm text-muted">Kitobdagi har bir band va uning platformadagi joyini tekşiring.</div>
           </a>
         </div>
 

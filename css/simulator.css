@@ -2555,9 +2555,37 @@
     min-height: 240px;
     padding: 8px 6px 12px;
   }
-  /* Prevent desktop icons from colliding with windows on narrow phone screens */
+  /* Prevent desktop icons & taskbar widgets from colliding on narrow phone screens */
   .win-icons-col {
     display: none !important;
+  }
+  .win-tb-widget,
+  .win-tb-search,
+  .win-tb-tray .win-tray-icons,
+  .win-tb-tray > span:not(.win-tb-clock) {
+    display: none !important;
+  }
+  .win-taskbar {
+    justify-content: space-between !important;
+    padding: 0 8px !important;
+  }
+  .win-tb-tray {
+    position: static !important;
+    gap: 4px !important;
+    font-size: 0.62rem !important;
+    padding: 2px 4px !important;
+    flex-shrink: 0 !important;
+  }
+  .win-tb-dot {
+    width: 26px !important;
+    height: 26px !important;
+  }
+  .win-snip-bar {
+    white-space: nowrap !important;
+    font-size: 0.72rem !important;
+    padding: 4px 10px !important;
+    gap: 7px !important;
+    top: 6px !important;
   }
   .dual-mon-grid {
     grid-template-columns: 1fr;

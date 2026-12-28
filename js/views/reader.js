@@ -119,18 +119,19 @@
         ].filter(Boolean).join(" ") : "";
 
         const cellsHtml = r.cells.map((c, ci) => {
-          if (ci === 0) return `<td class="col-num">${WU.esc(c)}</td>`;
+          const lbl = WU.esc(blk.headers[ci] || "");
+          if (ci === 0) return `<td class="col-num" data-label="${lbl}">${WU.esc(c)}</td>`;
           if (ci === 1) {
-            return `<td>
+            return `<td class="col-cmd" data-label="${lbl}">
               <div class="book-cmd">${WU.esc(c)}</div>
               ${badges ? `<div class="flex flex-wrap gap-2 mt-2">${badges}</div>` : ""}
               ${renderItemActions(r.itemId)}
             </td>`;
           }
           if (blk.tableType === "compare" && ci === 2) {
-            return `<td><div class="book-cmd">${WU.esc(c)}</div></td>`;
+            return `<td class="col-cmp" data-label="${lbl}"><div class="book-cmd">${WU.esc(c)}</div></td>`;
           }
-          return `<td>${WU.esc(c).replace(/\n/g, "<br>")}</td>`;
+          return `<td class="col-text" data-label="${lbl}">${WU.esc(c).replace(/\n/g, "<br>")}</td>`;
         }).join("");
         return `<tr class="row-${r.safety || "safe"}" id="row-${r.itemId}">${cellsHtml}</tr>`;
       }).join("");
@@ -138,7 +139,7 @@
       return `
         ${blk.continued ? `<div class="text-xs text-soft fw-bold mt-2">${WU.esc(blk.subsection)} (davomi)</div>` : ""}
         <div class="book-table-wrap">
-          <table class="book-table">
+          <table class="book-table book-data-table">
             <thead><tr>${blk.headers.map((h) => `<th>${WU.esc(h)}</th>`).join("")}</tr></thead>
             <tbody>${trs}</tbody>
           </table>
@@ -225,11 +226,17 @@
     root.innerHTML = `
       <div class="page-shell">
         <div class="reader-layout">
-          <aside class="card reader-toc no-print">
-            <div class="fw-black mb-2" style="font-size:0.95rem;">Mundarija (36 bet)</div>
-            ${tocHtml}
-            <hr style="border:0;border-top:1px solid var(--border);margin:12px 0;" />
-            <a href="#/pdf" class="btn btn-sm" style="width:100%;">${WU.icon("file")} Asl PDF ni ociş</a>
+          <aside class="card reader-toc no-print" data-role="reader-toc">
+            <div class="toc-desktop-head fw-black mb-2" style="font-size:0.95rem;">Mundarija (36 bet)</div>
+            <button type="button" class="toc-mobile-toggle" data-role="toc-toggle" aria-expanded="false">
+              <span>📑 Mundarija (36 bet) • ${pageNum}-bet</span>
+              <span class="toc-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="toc-body">
+              ${tocHtml}
+              <hr style="border:0;border-top:1px solid var(--border);margin:12px 0;" />
+              <a href="#/pdf" class="btn btn-sm" style="width:100%;">${WU.icon("file")} Asl PDF ni ociş</a>
+            </div>
           </aside>
 
           <div>
@@ -267,6 +274,15 @@
     `;
 
     // Events
+    const tocAside = root.querySelector('[data-role="reader-toc"]');
+    const tocToggle = root.querySelector('[data-role="toc-toggle"]');
+    if (tocAside && tocToggle) {
+      tocToggle.addEventListener("click", () => {
+        const isOpen = tocAside.classList.toggle("toc-open");
+        tocToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+
     root.querySelectorAll("[data-toggle-hint]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const box = document.getElementById("hint-" + btn.dataset.toggleHint);

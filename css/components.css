@@ -67,26 +67,6 @@
   .btn { max-width: 100%; white-space: normal; text-align: center; }
   .hero-actions .btn { width: 100%; }
   .callout { padding: 11px 12px; }
-  .reader-layout {
-    grid-template-columns: minmax(0, 1fr) !important;
-  }
-  .reader-layout > * { min-width: 0; width: 100%; max-width: 100%; }
-  .reader-toc {
-    position: static;
-    max-height: 300px;
-  }
-  .reader-toolbar { padding: 8px; }
-  .book-sheet-head { flex-wrap: wrap; }
-  .book-sheet-foot { flex-wrap: wrap; gap: 8px; }
-  .variant-bar { align-items: stretch; }
-  .variant-pill { flex: 1 1 120px; text-align: center; }
-  .pill-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pill-tab { width: 100%; }
-  .item-actions-bar .btn { flex: 1 1 90px; }
-  .flashcard { min-height: 220px; padding: 18px 14px; }
-  .order-item { align-items: flex-start; }
-  .order-controls { flex-shrink: 0; }
-  .notes-textarea { min-height: 180px; }
 }
 
 .wu-icon {
@@ -748,4 +728,147 @@
 
 @media (max-width: 820px) {
   .simple-guide-grid { grid-template-columns: 1fr; gap: 8px; }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   Mobile & Tablet Reader Fix (Collapsible Static Mundarija + Stacked Cards)
+   Must remain at the bottom of components.css so cascade always wins!
+   ═══════════════════════════════════════════════════════════════════════════ */
+.toc-mobile-toggle {
+  display: none;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-align: left;
+}
+.toc-mobile-toggle .toc-chevron {
+  font-size: 1.05rem;
+  color: var(--brand-700);
+  transition: transform 180ms ease;
+}
+.reader-toc.toc-open .toc-mobile-toggle .toc-chevron {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 980px) {
+  .reader-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px;
+  }
+  .reader-layout > * { min-width: 0; width: 100%; max-width: 100%; }
+  .reader-toc {
+    position: static !important;
+    top: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 8px 12px !important;
+    z-index: auto !important;
+  }
+  .toc-desktop-head { display: none; }
+  .toc-mobile-toggle { display: flex; }
+  .reader-toc .toc-body { display: none; }
+  .reader-toc.toc-open .toc-body {
+    display: block;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    max-height: 55vh;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .reader-toolbar { padding: 8px 10px; gap: 8px; }
+  .book-sheet-head { flex-wrap: wrap; gap: 8px; }
+  .book-sheet-foot { flex-wrap: wrap; gap: 8px; }
+  .variant-bar { align-items: stretch; }
+  .variant-pill { flex: 1 1 120px; text-align: center; }
+  .pill-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pill-tab { width: 100%; }
+  .flashcard { min-height: 210px; padding: 18px 14px; }
+  .order-item { align-items: flex-start; }
+  .order-controls { flex-shrink: 0; }
+  .notes-textarea { min-height: 180px; }
+
+  /* Stacked readable mobile cards for book data tables (zero horizontal clipping!) */
+  .book-table-wrap:has(.book-data-table) {
+    border: 0;
+    overflow: visible;
+    margin: 10px 0 14px;
+  }
+  .book-data-table,
+  .book-data-table tbody {
+    display: block;
+    width: 100%;
+  }
+  .book-data-table thead {
+    display: none;
+  }
+  .book-data-table tr {
+    display: block;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+    box-shadow: var(--shadow-sm);
+  }
+  .book-data-table td {
+    display: block;
+    padding: 4px 0;
+    border-top: 0;
+    width: 100% !important;
+    text-align: left !important;
+  }
+  .book-data-table td.col-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto !important;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 7px;
+    margin-bottom: 5px;
+    border-radius: 999px;
+    background: var(--brand-100);
+    color: var(--brand-700);
+    font-size: 0.74rem;
+    font-weight: 900;
+  }
+  .book-data-table td.col-cmd {
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border);
+    margin-bottom: 6px;
+  }
+  .book-data-table td.col-cmd .book-cmd {
+    font-size: 0.98rem;
+  }
+  .book-data-table td.col-text::before,
+  .book-data-table td.col-cmp::before {
+    content: attr(data-label) ": ";
+    font-weight: 800;
+    color: var(--text-soft);
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    display: inline;
+  }
+  .book-data-table .item-actions-bar {
+    gap: 6px;
+    margin-top: 9px;
+  }
+  .book-data-table .item-actions-bar .btn {
+    flex: 1 1 auto;
+    min-height: 32px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+  }
 }
